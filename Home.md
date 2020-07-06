@@ -5,3 +5,5 @@ The Boxalino Real Time User Experience (RTUX) Integration repository will consis
 Before continuing, make sure that:
 1. a narrative API endpoint has been provided for the Boxalino account 
 2. the Boxalino account has an active data index (be it development or production)
+
+Per request, the official **Narrative API Technical References** can be provided.
