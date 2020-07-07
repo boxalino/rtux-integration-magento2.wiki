@@ -7,9 +7,11 @@ The Boxalino widget is **navigation** and other properties are inherited from th
 >
 > _If there is no narrative assigned to the choice/widget requested, the response will be empty._
 
+## Integration description
 
 _The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic. Following this integration, the content for **product_list** is being replaced by the Narrative API. These guidelines do not update the default Magento2 catalog_category_view template_
 
+## Steps
 In order to enable Boxalino navigation, the following steps are needed:
 
 ### 1. Implement the Boxalino RTUX API ContextInterface
