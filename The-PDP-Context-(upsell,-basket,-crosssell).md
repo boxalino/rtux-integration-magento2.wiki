@@ -1,0 +1,38 @@
+The PDP context is used in order to access recommendations customized for the product items defined as the "item contexts"(ex: crosssell, upsell, basket, etc)
+The content of the response depends 100% on your design and layout blocks desired.
+
+Before you start, the layout blocks & narrative layout must be defined in Boxalino Intelligence admin.
+If there is no narrative assigned to the choice/widget requested, the response will be empty.
+
+_The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic. Following this integration, a related products collection will be displayed on any product page based on the IDs provided by Boxalino. Magento2 already has the **Related** block which is used generically for the related products. The template requires a property "type" which must be configured in the Narrative Layout by using values from your template_
+
+*For the guidelines bellow, no Magento2 template update is needed*
+
+In order to show Boxalino product-related recommendations, the following steps are needed:
+
+### 1. Implement the Boxalino RTUX API ContextInterface
+In the most basic integration (ex: [when extending from the provided base ContextAbstract](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/Context/ItemContext.php) ) - only 3 functions are left to be implemented in order to set:
+- the products visibility (as filter values)
+- the products category (as filter - depends on the context)
+- the return fields (which can be set via layout XML as well)
+
+The filters list can be changed by rewriting the _addFilters(RequestInterface $request)_ function.
+
+_FYI: the **ItemRequestDefinitionInterface** must be defined on the context due to the nature of the context: product-based._
+
+### 2. [Create the Related block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php) 
+To keep things simple, the default Magento2 Related block is used as a parent in order to also ensure a safe fallback strategy.
+As always, [the required context definition properties](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php#L116) must be set: widget, hit count and *product item id*.
+
+Because the default template is being used, it means that the [**$_itemCollection**](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php#L156) property must be replaced with the Narrative API response. In case there are more widget requests within the Narrative Layout definition - the collection is accessed depending on the "recommendation" type (same as it is used in the template)
+
+### 3. [Update the DI](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L5)
+
+
+***
+## Layout Blocks JSON
+[{"id":815,"uniqueKey":"product","parametersJsonScheme":"{\n  \"title\": \"Product\",\n  \"type\": \"object\",\n  \"properties\": {\n \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}","format":null,"widgets":[],"parameters":[{"name":"template","values":["Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/item.phtml"]},{"name":"bx-hit","values":["accessor"]},{"name":"content-resource","values":["c-r=t"]},{"name":"name","values":["rtux_api_product_item"]},{"name":"type","values":["Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Item\\Block"]}],"subRenderings":[],"route":"visual-elements","reqParams":null,"$fromServer":true,"parentResource":null,"restangularCollection":false,"isSelected":true},{"id":921,"uniqueKey":"pdp_recommendation_ids","parametersJsonScheme":"{\n  \"title\": \"Product List\",\n  \"type\": \"object\",\n  \"properties\": {\n     \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    },\n \"type\": {\n      \"type\": \"string\",\n      \"description\": \"Recommendation block type (related, upsell, etc)\"\n    }\n  }\n}","format":null,"widgets":[],"parameters":[{"name":"bx-hits","values":["accessor"]},{"name":"model","values":["Boxalino\\RealTimeUserExperience\\Model\\Response\\Content\\ApiEntityCollection"]},{"name":"content-resource","values":["c-r=t"]},{"name":"name","values":["rtux_api_pdp_ids"]}],"subRenderings":[],"route":"visual-elements","reqParams":null,"$fromServer":true,"parentResource":null,"restangularCollection":false,"isSelected":true}]
+
+***
+## Narrative Layout JSON
+> [{"id":820,"status":null,"uniqueKey":"pdp","aliases":null,"widgets":["related"],"allWidgets":null,"parametersJsonScheme":null,"seoContent":{"title":[{"language":"de","value":""}],"metaTags":[],"h1":[{"language":"de","value":""}],"others":[{"name":"breadcrumbs","value":[{"language":"de","value":""}]}]},"contexts":[],"layoutModels":null,"acts":[{"parameters":[null],"chapter":{"format":"CPOActChapter","contexts":[],"subActs":[],"journeyStepUniqueKeys":null,"callToActions":null,"renderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[{"visualElementModelUniqueKey":"pdp_recommendation_ids","label":"Related","parameters":[{"name":"accessor","values":[""],"value":""},{"name":"type","values":["related"],"value":"related"}],"visualElement":null,"subRenderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[{"visualElementModelUniqueKey":"product","label":null,"parameters":[{"name":"accessor","values":[""],"value":""}],"visualElement":null,"subRenderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[],"parameters":null}}],"startVal":{"accessor":""}}],"parameters":null}}],"startVal":{"accessor":"","type":"related"},"hiddenParams":{}},{"visualElementModelUniqueKey":"pdp_recommendation_ids","label":"Similar","parameters":[{"name":"accessor","values":["similar"],"value":"similar"},{"name":"type","values":["upsell"],"value":"upsell"}],"visualElement":null,"subRenderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[],"parameters":null}}],"startVal":{"accessor":"similar","type":"upsell"},"hiddenParams":{}}],"parameters":null}}],"parameters":null}}],"parameters":[],"route":"narratives","reqParams":null,"$fromServer":false,"parentResource":null,"restangularCollection":false,"isSelected":true}]
