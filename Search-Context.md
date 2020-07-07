@@ -14,6 +14,7 @@ Due to the listing context, the following elements are defined as layout blocks 
 1. toolbar
 2. pagination
 3. sorting 
+
 Templates and block types have been provided as well but the decision to re-use them is up to the integrator.
 
 ## Steps
