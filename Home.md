@@ -8,3 +8,5 @@ Before continuing, make sure that:
 3. the working setup is using the appropriate configurations (dev/test flags, API key, account name, etc)
 
 Per request, the official **Narrative API Technical References** can be provided.
+
+The wiki same as the guideline samples has a status of _work in progress_.
