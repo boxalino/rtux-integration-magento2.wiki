@@ -12,6 +12,7 @@ The content of the response depends 100% on your design and layout blocks desire
 _The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic. Following this integration, a related products collection will be displayed on any product page based on the IDs provided by Boxalino. Magento2 already has the **Related** block which is used generically for the related products. The template requires a property "type" which must be configured in the Narrative Layout by using values from your template. The strategy is to be replicated for other PDP blocks**._
 
 *For the guidelines bellow, no Magento2 template update is needed*
+
 **API response contain strategy is under-development.
 
 ## Steps
