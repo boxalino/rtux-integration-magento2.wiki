@@ -11,11 +11,11 @@ The Boxalino widget is **navigation** and other properties are inherited from th
 
 _The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic. Following this integration, the content for **product_list** is being replaced by the Narrative API. These guidelines do not update the default Magento2 catalog_category_view template_
 
-Due to the listing context, the following elements are defined as layout blocks and used in the API layout:
+Due to the listing context, the following elements are defined as layout blocks and used in the API layout. 
+Templates and block types have been provided as well but the decision to re-use them is up to the integrator:
 1. toolbar
 2. pagination
 3. sorting 
-Templates and block types have been provided as well but the decision to re-use them is up to the integrator.
 
 ## Steps
 In order to enable Boxalino navigation, the following steps are needed:
