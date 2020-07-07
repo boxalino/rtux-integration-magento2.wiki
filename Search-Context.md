@@ -10,12 +10,11 @@ The Boxalino widget is **search**. The rest of the properties are inherited from
 ## Integration description
 _The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic. Following this integration, the page title ( `public function getSearchQueryText()` and the main-content **search.result** is being replaced by the Narrative API. These guidelines do not update the default Magento2 catalogsearch_result_index template_
 
-Due to the listing context, the following elements are defined as layout blocks and used in the API layout:
+Due to the listing context, the following elements are defined as layout blocks and used in the API layout. 
+Templates and block types have been provided as well but the decision to re-use them is up to the integrator:
 1. toolbar
 2. pagination
 3. sorting 
-
-Templates and block types have been provided as well but the decision to re-use them is up to the integrator.
 
 ## Steps
 In order to enable Boxalino search, the following steps are needed:
