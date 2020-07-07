@@ -1,9 +1,12 @@
 The _navigation context_ is about replacing category views with API response blocks.
 The Boxalino widget is **navigation** and other properties are inherited from the request & Magento2 configurations (hitCount, sorting, facets etc)
 
-_The content of the response depends 100% on your design and layout blocks desired._
-_Before you start, the layout blocks & narrative layout must be defined in Boxalino Intelligence admin._
-_If there is no narrative assigned to the choice/widget requested, the response will be empty._
+> _The content of the response depends 100% on your design and layout blocks desired._
+>
+> _Before you start, the layout blocks & narrative layout must be defined in Boxalino Intelligence admin._
+>
+> _If there is no narrative assigned to the choice/widget requested, the response will be empty._
+
 
 _The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic. Following this integration, the content for **product_list** is being replaced by the Narrative API. These guidelines do not update the default Magento2 catalog_category_view template_
 
