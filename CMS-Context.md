@@ -1,8 +1,11 @@
 The CMS context can be used on any page in your e-shop.
 The content of the response depends 100% on your design and layout blocks desired.
 
-Before you start, the layout blocks & narrative layout must be defined in Boxalino Intelligence admin.
-If there is no narrative assigned to the choice/widget requested, the response will be empty.
+> _The content of the response depends 100% on your design and layout blocks desired._
+>
+> _Before you start, the layout blocks & narrative layout must be defined in Boxalino Intelligence admin._
+>
+> _If there is no narrative assigned to the choice/widget requested, the response will be empty._
 
 _In the **Layout Blocks JSON** & **Narrative Layout JSON** sample provided , a "home" widget will be added to the home page (ex: a list of products)._
 
