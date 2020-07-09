@@ -14,9 +14,9 @@ Each of the guidelines/use-cases described in the Wiki have links to point to th
 ### The [REQUEST component](https://github.com/boxalino/rtux-api-php/tree/master/src/Service/Api/Request)
 
 The main elements of a request are:
-1. The [_Request Definition Interface_](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Request/RequestDefinition.php) is the data contract for the *request*: it describes the properties required for the request. Based on the context of the scenario used, the options are: autocomplete, item listing and search request definition.
+1. The [_Request Definition Interface_](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Request/RequestDefinition.php) is the data contract for the *request*: it describes the properties required for the API JSON request. Based on the context of the scenario used, the options are: autocomplete, item listing and search request definition.
 
-2. The [_Request Context Interface](https://github.com/boxalino/rtux-api-php/tree/master/src/Service/Api/Request/Context) is using the matching _request definition interface_ . 
+2. The [_Request Context Interface_](https://github.com/boxalino/rtux-api-php/tree/master/src/Service/Api/Request/Context) is using the matching _Request Definition Interface_ . This layer receives the framework *Request* entity, transforms it to a JSON request (by using the  [RequestTransformerInterface](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Request/RequestTransformerInterface.php) and the matching RequestDefintionInterface)
 
 3. An [_API page loader_](https://github.com/boxalino/rtux-magento2/blob/master/Model/Request/ApiPageLoader.php) is using the provided _request context interface_ in order to make the API call. The output is the [_API response page_](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Page/ApiResponsePage.php) which is then used in the block to access the content.
 
