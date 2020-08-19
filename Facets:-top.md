@@ -10,6 +10,8 @@ With the use of the property **"position":"top"** - the content can be accessed 
 This is a strategy applied in case of top-facets.
 > Note: the facet must have the property "position":"top" configured as well.
 
+## Integration 
+
 In order to display the content from the "top" response, the layout XML has to be updated:
 1. [search layout](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/layout/catalogsearch_result_index.xml)
 2. [category view layout](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/layout/catalogsearch_result_index.xml)
