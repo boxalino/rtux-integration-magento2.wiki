@@ -26,7 +26,7 @@ The Boxalino Layout Block uses **same** **model** as the navigation facets layou
 
 Have a look at the [top facets template](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/templates/api/layered-navigation/top.phtml).
 
-Same facet_renderer_api layout block is defined as child. The only difference is the **name** which is redefined via the Parameters.
+> Same facet_renderer_api layout block is defined as child. The only difference is the **name** which is redefined via the Parameters.
 
 Now you are ready to use the top facets in the view. Just add the new element to the desired narrative layout.
 
