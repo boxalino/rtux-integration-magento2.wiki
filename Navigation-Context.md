@@ -30,7 +30,7 @@ The filters list can be changed by rewriting the _addFilters(RequestInterface $r
 
 _FYI: the **ListingRequestDefinitionInterface** must be defined on the context due to the nature of the context: listing._
 
-### 2. [Create the Navigation/VIew block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Navigation.php) 
+### 2. [Create the Navigation/View block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Navigation.php) 
 To keep things simple, the default Magento2 Catalog Category View block is used as a parent in order to also ensure a safe fallback strategy.
 As always, [the required context definition properties](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php#L116) must be set: widget, hit count and *product item id*.
 
@@ -42,11 +42,665 @@ https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Navi
 
 ### 3. [Update the DI](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L3)
 
+### 4. Follow the [navigation facets](https://github.com/boxalino/rtux-integration-magento2/wiki/Facets:-navigation) integration
+
+### 5. (Optional) Follow the [top facets](https://github.com/boxalino/rtux-integration-magento2/wiki/Facets:-top) integration
+
 
 ***
 ## Layout Blocks JSON
-_work in progress: facets_
+
+>[
+  {
+    "id": 972,
+    "uniqueKey": "product_list_api",
+    "parametersJsonScheme": "{\n  \"title\": \"Product List\",\n  \"type\": \"object\",\n  \"properties\": {\n     \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-hits",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/listing.phtml"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ListProduct"
+        ]
+      },
+      {
+        "name": "model",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Model\\Response\\Content\\ApiEntityCollection"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_product_list"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 976,
+    "uniqueKey": "product",
+    "parametersJsonScheme": "{\n  \"title\": \"Product\",\n  \"type\": \"object\",\n  \"properties\": {\n \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/item.phtml"
+        ]
+      },
+      {
+        "name": "bx-hit",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_product_item"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Item\\Block"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 977,
+    "uniqueKey": "pagination",
+    "parametersJsonScheme": "{\n  \"title\": \"Pager Parameters (per Magento2 configurations)\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"useContainer\": {\n      \"title\": \"Use container\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"showAmounts\": {\n      \"title\": \"Show amounts\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"showPerPage\": {\n      \"title\": \"Show per page\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"showPager\": {\n      \"title\": \"Show pager\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-pagination",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_pagination"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Pager"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/pagination.phtml"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 978,
+    "uniqueKey": "sorting",
+    "parametersJsonScheme": "{\n  \"title\": \"Sorting\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-sort",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_sorting"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Sorting"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/sorter.phtml"
+        ]
+      },
+      {
+        "name": "model",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Model\\Response\\Content\\ApiSorting"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 979,
+    "uniqueKey": "toolbar",
+    "parametersJsonScheme": "{\n  \"title\": \"Accessor\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-hitCounts",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_toolbar"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Toolbar"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 984,
+    "uniqueKey": "toolbar_pagination",
+    "parametersJsonScheme": "{\n  \"title\": \"Accessor\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-hitCounts",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_toolbar_pagination"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Toolbar"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+        ]
+      }
+    ],
+    "subRenderings": [
+      {
+        "parameters": [],
+        "rendering": {
+          "contexts": [],
+          "layoutModels": [],
+          "visualElements": [
+            {
+              "visualElementModelUniqueKey": "pagination",
+              "label": null,
+              "parameters": [
+                {
+                  "name": "useContainer",
+                  "values": [
+                    "true"
+                  ]
+                },
+                {
+                  "name": "showAmounts",
+                  "values": [
+                    "false"
+                  ]
+                },
+                {
+                  "name": "showPerPage",
+                  "values": [
+                    "true"
+                  ]
+                },
+                {
+                  "name": "showPager",
+                  "values": [
+                    "true"
+                  ]
+                }
+              ],
+              "visualElement": null,
+              "subRenderings": []
+            }
+          ],
+          "parameters": null
+        }
+      }
+    ],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 985,
+    "uniqueKey": "toolbar_sort_options",
+    "parametersJsonScheme": "{\n  \"title\": \"Accessor\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-hitCounts",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_toolbar_sorting"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Toolbar"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+        ]
+      }
+    ],
+    "subRenderings": [
+      {
+        "parameters": [],
+        "rendering": {
+          "contexts": [],
+          "layoutModels": [],
+          "visualElements": [
+            {
+              "visualElementModelUniqueKey": "sorting",
+              "label": null,
+              "parameters": [],
+              "visualElement": null,
+              "subRenderings": []
+            }
+          ],
+          "parameters": null
+        }
+      }
+    ],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  }
+]
 
 ***
 ## Narrative Layout JSON
-_work in progress : facets_
+
+>[
+  {
+    "id": 884,
+    "status": null,
+    "uniqueKey": "navigation",
+    "aliases": null,
+    "widgets": [
+      "navigation"
+    ],
+    "allWidgets": null,
+    "parametersJsonScheme": null,
+    "seoContent": {
+      "title": [
+        {
+          "language": "de",
+          "value": ""
+        }
+      ],
+      "metaTags": [],
+      "h1": [
+        {
+          "language": "de",
+          "value": ""
+        }
+      ],
+      "others": [
+        {
+          "name": "breadcrumbs",
+          "value": [
+            {
+              "language": "de",
+              "value": ""
+            }
+          ]
+        }
+      ]
+    },
+    "contexts": [],
+    "layoutModels": null,
+    "acts": [
+      {
+        "parameters": [
+          null
+        ],
+        "chapter": {
+          "format": "CPOActChapter",
+          "contexts": [],
+          "subActs": [],
+          "journeyStepUniqueKeys": null,
+          "callToActions": null,
+          "renderings": [
+            {
+              "parameters": [
+                null
+              ],
+              "rendering": {
+                "contexts": [],
+                "layoutModels": [],
+                "visualElements": [
+                  {
+                    "visualElementModelUniqueKey": "facet_navigation_api",
+                    "label": "Left facets (navigation)",
+                    "parameters": [
+                      {
+                        "name": "accessor",
+                        "values": [
+                          ""
+                        ]
+                      }
+                    ],
+                    "visualElement": null,
+                    "subRenderings": [
+                      {
+                        "parameters": [
+                          null
+                        ],
+                        "rendering": {
+                          "contexts": [],
+                          "layoutModels": [],
+                          "visualElements": [],
+                          "parameters": null
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "visualElementModelUniqueKey": "toolbar_sort_options",
+                    "label": "Toolbar with sorting",
+                    "parameters": [
+                      {
+                        "name": "accessor",
+                        "values": [
+                          ""
+                        ]
+                      }
+                    ],
+                    "visualElement": null,
+                    "subRenderings": [
+                      {
+                        "parameters": [
+                          null
+                        ],
+                        "rendering": {
+                          "contexts": [],
+                          "layoutModels": [],
+                          "visualElements": [],
+                          "parameters": null
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "visualElementModelUniqueKey": "product_list_api",
+                    "label": "Category product list",
+                    "parameters": [
+                      {
+                        "name": "accessor",
+                        "values": [
+                          ""
+                        ]
+                      }
+                    ],
+                    "visualElement": null,
+                    "subRenderings": [
+                      {
+                        "parameters": [
+                          null
+                        ],
+                        "rendering": {
+                          "contexts": [],
+                          "layoutModels": [],
+                          "visualElements": [
+                            {
+                              "visualElementModelUniqueKey": "product",
+                              "label": null,
+                              "parameters": [
+                                {
+                                  "name": "accessor",
+                                  "values": [
+                                    ""
+                                  ]
+                                }
+                              ],
+                              "visualElement": null,
+                              "subRenderings": [
+                                {
+                                  "parameters": [
+                                    null
+                                  ],
+                                  "rendering": {
+                                    "contexts": [],
+                                    "layoutModels": [],
+                                    "visualElements": [],
+                                    "parameters": null
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "parameters": null
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "visualElementModelUniqueKey": "toolbar",
+                    "label": "Bottom toolbar (pagination)",
+                    "parameters": [
+                      {
+                        "name": "accessor",
+                        "values": [
+                          ""
+                        ]
+                      }
+                    ],
+                    "visualElement": null,
+                    "subRenderings": [
+                      {
+                        "parameters": [
+                          null
+                        ],
+                        "rendering": {
+                          "contexts": [],
+                          "layoutModels": [],
+                          "visualElements": [
+                            {
+                              "visualElementModelUniqueKey": "pagination",
+                              "label": "Pagination",
+                              "parameters": [
+                                {
+                                  "name": "useContainer",
+                                  "values": [
+                                    "true"
+                                  ]
+                                },
+                                {
+                                  "name": "showAmounts",
+                                  "values": [
+                                    "false"
+                                  ]
+                                },
+                                {
+                                  "name": "showPerPage",
+                                  "values": [
+                                    "false"
+                                  ]
+                                },
+                                {
+                                  "name": "showPager",
+                                  "values": [
+                                    "true"
+                                  ]
+                                }
+                              ],
+                              "visualElement": null,
+                              "subRenderings": [
+                                {
+                                  "parameters": [
+                                    null
+                                  ],
+                                  "rendering": {
+                                    "contexts": [],
+                                    "layoutModels": [],
+                                    "visualElements": [],
+                                    "parameters": null
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "parameters": null
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "parameters": null
+              }
+            }
+          ],
+          "parameters": null
+        }
+      }
+    ],
+    "parameters": [],
+    "route": "narratives",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  }
+]
