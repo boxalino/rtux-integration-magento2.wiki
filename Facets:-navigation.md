@@ -19,7 +19,12 @@ The [range facet (ex:price)](https://github.com/boxalino/rtux-integration-magent
 2. _Add the Layout Blocks_ 
 Per Magento2 pattern, the navigation block will inherit a _renderer_ and a _state_ child. In the provided JSON structure, the [rtux-magento2 blocks](https://github.com/boxalino/rtux-magento2/wiki/Layered-Navigation) are being used.
 
-3. _Update the DI_
+3. _Check out the ApiFacet model_
+The provided [ApiFacet model](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiFacet.php) can be used as is or as a base for your custom logic.
+
+> The model requires the configuration for the selected values delimiter which is done via [di.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L48); This is the character by which the multi-select filter items will be divided.
+
+4. _Update the DI_
 As mentioned in the Layered Navigation documentation, the navigation is a declared virtualType. 
 For the context of search/navigation (where the layered navigation is typically used), [new preferences have to be declared](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/di.xml) for the Magento\LayeredNavigation\Block\Navigation types.
 
