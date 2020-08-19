@@ -18,14 +18,31 @@ The proposed strategy is as follows:
 ## Steps
 In order to enable Boxalino JS autocomplete requests, the following steps must be followed:
 
-1. _Update plugin configurations._ In order to make API requests just with the use of the API-key, request from Boxalino support team the **JavaScript API Key**. The configurations path in your Magento2 back-end is: _Stores >> Configuration >> Boxalino API >> REST API >> JS API Key_
-2. _Initialize the rtuxApiHelper JS component_. This is achieved by adding the [_Boxalino_RealTimeUserExperience::js.phtml_](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/layout/default.xml#L8) to the layout.
-3. _Design planning_ :
+1. _Update plugin configurations._ 
+
+In order to make API requests just with the use of the API-key, request from Boxalino support team the **JavaScript API Key**. The configurations path in your Magento2 back-end is: _Stores >> Configuration >> Boxalino API >> REST API >> JS API Key_
+
+2. _Initialize the rtuxApiHelper JS component_. 
+
+This is achieved by adding the [_Boxalino_RealTimeUserExperience::js.phtml_](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/layout/default.xml#L8) to the layout.
+
+3. _Design planning_ 
+
   * consider what properties from the Boxalino data-index are required for your integration; these have to be added as "return fields" in the Boxalino Intelligence "search" widget; (ex: title, discountedPrice, products_url_key, products_image)
   * decide the layout; as a general practice, it has the following elements in order: _a list of textual suggestions_, _a "Products" title_ to divide sections, _a list of products_; after this base implementation, feel free to extend the layout to also include blogs, filters (categories) and other elements.
-4. _Create the templates_. As a recommendation, keep the [JS template in a phtml/html file](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/templates/api/autocomplete/template.phtml) which can easily be edited/extended without touching the JavaScript logic. For the purpose of the integration, 3 templates are provided marked by **ID** which is assign to each content type in the Boxalino Layout Block. 
-5. _Create the JS mixin_. Follow the [mixin documentation](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/web/js/rtuxApiAutocompleteMixin.js) available in the JS file.
-6. _Add the Layout Blocks & Narrative_. In order to receive a response, the narrative has to be present in Boxalino Intelligence. Feel free to use the sample structures available in wiki.
+
+4. _Create the templates_. 
+
+As a recommendation, keep the [JS template in a phtml/html file](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/templates/api/autocomplete/template.phtml) which can easily be edited/extended without touching the JavaScript logic. For the purpose of the integration, 3 templates are provided marked by **ID** which is assign to each content type in the Boxalino Layout Block. 
+
+5. _Create the JS mixin_. 
+
+Follow the [mixin documentation](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/web/js/rtuxApiAutocompleteMixin.js) available in the JS file.
+
+6. _Add the Layout Blocks & Narrative_. 
+
+In order to receive a response, the narrative has to be present in Boxalino Intelligence. Feel free to use the sample structures available in wiki.
+
 7. _Activate the integration_; 
   * [update requirejs-config.js](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/requirejs-config.js#L9)
   * [add the JS template](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/layout/default.xml#L18) on the layout
