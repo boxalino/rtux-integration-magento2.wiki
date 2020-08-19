@@ -42,11 +42,1221 @@ In order to replace the content of "search.result", the template is being update
 
 ### 3. [Update the DI](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L4)
 
+### 4. Follow the [navigation facets](https://github.com/boxalino/rtux-integration-magento2/wiki/Facets:-navigation) integration
+
+### 5. (Optional) Follow the [top facets](https://github.com/boxalino/rtux-integration-magento2/wiki/Facets:-top) integration
 
 ***
 ## Layout Blocks JSON
-_work in progress: facets_
+
+> [
+  {
+    "id": 972,
+    "uniqueKey": "product_list_api",
+    "parametersJsonScheme": "{\n  \"title\": \"Product List\",\n  \"type\": \"object\",\n  \"properties\": {\n     \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-hits",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/listing.phtml"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ListProduct"
+        ]
+      },
+      {
+        "name": "model",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Model\\Response\\Content\\ApiEntityCollection"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_product_list"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 973,
+    "uniqueKey": "search_title_api",
+    "parametersJsonScheme": "{\n  \"title\": \"Title (H1)\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Normal Search Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"normal search titlein German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"normal search title in English\"\n        }\n      }\n    },\n    \"bx_alternate_title\": {\n      \"type\": \"object\",\n      \"title\": \"Corrected Search Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"corrected search title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"corrected search titlein English\"\n        }\n      }\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"facet accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-search-title",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Api\\Block"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/element/title-h1.phtml"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_search_title"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 976,
+    "uniqueKey": "product",
+    "parametersJsonScheme": "{\n  \"title\": \"Product\",\n  \"type\": \"object\",\n  \"properties\": {\n \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/item.phtml"
+        ]
+      },
+      {
+        "name": "bx-hit",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_product_item"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Item\\Block"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 977,
+    "uniqueKey": "pagination",
+    "parametersJsonScheme": "{\n  \"title\": \"Pager Parameters (per Magento2 configurations)\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"useContainer\": {\n      \"title\": \"Use container\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"showAmounts\": {\n      \"title\": \"Show amounts\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"showPerPage\": {\n      \"title\": \"Show per page\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"showPager\": {\n      \"title\": \"Show pager\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-pagination",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_pagination"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Pager"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/pagination.phtml"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 978,
+    "uniqueKey": "sorting",
+    "parametersJsonScheme": "{\n  \"title\": \"Sorting\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-sort",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_sorting"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Sorting"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/sorter.phtml"
+        ]
+      },
+      {
+        "name": "model",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Model\\Response\\Content\\ApiSorting"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 979,
+    "uniqueKey": "toolbar",
+    "parametersJsonScheme": "{\n  \"title\": \"Accessor\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-hitCounts",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_toolbar"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Toolbar"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 980,
+    "uniqueKey": "title_h3",
+    "parametersJsonScheme": "{\n  \"title\": \"Title (H3)\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"title in English\"\n        }\n      }\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/element/title-h3.phtml"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_title_h3"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Api\\Block"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 981,
+    "uniqueKey": "title_h1",
+    "parametersJsonScheme": "{\n  \"title\": \"Title (H1)\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"title in English\"\n        }\n      }\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_title_h1"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Api\\Block"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/element/title-h1.phtml"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 982,
+    "uniqueKey": "title_h3_see_all_link",
+    "parametersJsonScheme": "{\n  \"title\": \"Title (h3) with 'See All' link\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Title in English\"\n        }\n      }\n    },\n    \"see_all_label\": {\n      \"type\": \"object\",\n      \"title\": \"See all link label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"See all link label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"See all link label in English\"\n        }\n      }\n    },\n    \"see_all_link\": {\n      \"type\": \"object\",\n      \"title\": \"See all link\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"See all link in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"See all link in English\"\n        }\n      }\n    },\n   \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_title_h3_see_all_link"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Api\\Block"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/element/title-h3-see-all-link.phtml"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 984,
+    "uniqueKey": "toolbar_pagination",
+    "parametersJsonScheme": "{\n  \"title\": \"Accessor\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-hitCounts",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_toolbar_pagination"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Toolbar"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+        ]
+      }
+    ],
+    "subRenderings": [
+      {
+        "parameters": [],
+        "rendering": {
+          "contexts": [],
+          "layoutModels": [],
+          "visualElements": [
+            {
+              "visualElementModelUniqueKey": "pagination",
+              "label": null,
+              "parameters": [
+                {
+                  "name": "useContainer",
+                  "values": [
+                    "true"
+                  ]
+                },
+                {
+                  "name": "showAmounts",
+                  "values": [
+                    "false"
+                  ]
+                },
+                {
+                  "name": "showPerPage",
+                  "values": [
+                    "true"
+                  ]
+                },
+                {
+                  "name": "showPager",
+                  "values": [
+                    "true"
+                  ]
+                }
+              ],
+              "visualElement": null,
+              "subRenderings": []
+            }
+          ],
+          "parameters": null
+        }
+      }
+    ],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 985,
+    "uniqueKey": "toolbar_sort_options",
+    "parametersJsonScheme": "{\n  \"title\": \"Accessor\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-hitCounts",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "name",
+        "values": [
+          "rtux_api_toolbar_sorting"
+        ]
+      },
+      {
+        "name": "type",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Toolbar"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+        ]
+      }
+    ],
+    "subRenderings": [
+      {
+        "parameters": [],
+        "rendering": {
+          "contexts": [],
+          "layoutModels": [],
+          "visualElements": [
+            {
+              "visualElementModelUniqueKey": "sorting",
+              "label": null,
+              "parameters": [],
+              "visualElement": null,
+              "subRenderings": []
+            }
+          ],
+          "parameters": null
+        }
+      }
+    ],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  }
+]
 
 ***
 ## Narrative Layout JSON
-_work in progress : facets_
+
+> [
+  {
+    "id": 883,
+    "status": null,
+    "uniqueKey": "search",
+    "aliases": null,
+    "widgets": [
+      "search"
+    ],
+    "allWidgets": null,
+    "parametersJsonScheme": null,
+    "seoContent": {
+      "title": [
+        {
+          "language": "de",
+          "value": ""
+        }
+      ],
+      "metaTags": [],
+      "h1": [
+        {
+          "language": "de",
+          "value": ""
+        }
+      ],
+      "others": [
+        {
+          "name": "breadcrumbs",
+          "value": [
+            {
+              "language": "de",
+              "value": ""
+            }
+          ]
+        }
+      ]
+    },
+    "contexts": [],
+    "layoutModels": null,
+    "acts": [
+      {
+        "parameters": [
+          null
+        ],
+        "chapter": {
+          "format": "CPOActBranching",
+          "contexts": [
+            {
+              "choiceIds": [],
+              "journeySteps": [],
+              "variantIds": [],
+              "excludedUseCaseIds": [],
+              "languages": [],
+              "queryTexts": [],
+              "emptyQuery": null,
+              "fromIndex": null,
+              "toIndex": null,
+              "contextItems": [],
+              "contextParameters": [],
+              "orContextParameters": null,
+              "checkOtherContextParametersNotSetExclusive": null,
+              "checkOtherContextParametersNotSetList": [],
+              "filters": [],
+              "orFilters": null,
+              "checkOtherFiltersNotSetExclusive": null,
+              "checkOtherFiltersNotSetList": [],
+              "segmentationUniqueKeys": [],
+              "scriptConditions": [
+                {
+                  "expression": "{{template-some_results}}",
+                  "operator": "",
+                  "values": [],
+                  "orCondition": false
+                }
+              ],
+              "orScriptConditions": false
+            }
+          ],
+          "subActs": [
+            {
+              "parameters": [
+                null
+              ],
+              "act": {
+                "format": "CPOActChapter",
+                "contexts": [],
+                "subActs": [],
+                "journeyStepUniqueKeys": null,
+                "callToActions": null,
+                "renderings": [
+                  {
+                    "parameters": [
+                      null
+                    ],
+                    "rendering": {
+                      "contexts": [],
+                      "layoutModels": [],
+                      "visualElements": [
+                        {
+                          "visualElementModelUniqueKey": "facet_navigation_api",
+                          "label": "Facets (left)",
+                          "parameters": [
+                            {
+                              "name": "accessor",
+                              "values": [
+                                ""
+                              ]
+                            }
+                          ],
+                          "visualElement": null,
+                          "subRenderings": [
+                            {
+                              "parameters": [
+                                null
+                              ],
+                              "rendering": {
+                                "contexts": [],
+                                "layoutModels": [],
+                                "visualElements": [],
+                                "parameters": null
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "visualElementModelUniqueKey": "facet_top_api",
+                          "label": "Top facets",
+                          "parameters": [
+                            {
+                              "name": "accessor",
+                              "values": [
+                                ""
+                              ]
+                            }
+                          ],
+                          "visualElement": null,
+                          "subRenderings": [
+                            {
+                              "parameters": null,
+                              "rendering": {
+                                "contexts": [],
+                                "layoutModels": [],
+                                "visualElements": [],
+                                "parameters": null
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "visualElementModelUniqueKey": "search_title_api",
+                          "label": "Search Title",
+                          "parameters": [
+                            {
+                              "name": "title",
+                              "values": [
+                                "{\"de\":\"Suchergebnisse für '$.requests[0].searchQuery^'\",\"en\":\"Search results for '$.requests[0].searchQuery^'\"}"
+                              ]
+                            },
+                            {
+                              "name": "bx_alternate_title",
+                              "values": [
+                                "{\"de\":\"Korrigierte suchergebnisse für '$.responses[0].correctedSearchQuery^' statt '$.requests[0].searchQuery^'\",\"en\":\"Search results for '$.responses[0].correctedSearchQuery^' instead of '$.requests[0].searchQuery^'\"}"
+                              ]
+                            },
+                            {
+                              "name": "accessor",
+                              "values": [
+                                ""
+                              ]
+                            }
+                          ],
+                          "visualElement": null,
+                          "subRenderings": [
+                            {
+                              "parameters": [
+                                null
+                              ],
+                              "rendering": {
+                                "contexts": [],
+                                "layoutModels": [],
+                                "visualElements": [],
+                                "parameters": null
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "visualElementModelUniqueKey": "toolbar_sort_options",
+                          "label": "Toolber with sorting options",
+                          "parameters": [
+                            {
+                              "name": "accessor",
+                              "values": [
+                                ""
+                              ]
+                            }
+                          ],
+                          "visualElement": null,
+                          "subRenderings": [
+                            {
+                              "parameters": [
+                                null
+                              ],
+                              "rendering": {
+                                "contexts": [],
+                                "layoutModels": [],
+                                "visualElements": [],
+                                "parameters": null
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "visualElementModelUniqueKey": "product_list_api",
+                          "label": "Product List",
+                          "parameters": [
+                            {
+                              "name": "accessor",
+                              "values": [
+                                ""
+                              ]
+                            }
+                          ],
+                          "visualElement": null,
+                          "subRenderings": [
+                            {
+                              "parameters": [
+                                null
+                              ],
+                              "rendering": {
+                                "contexts": [],
+                                "layoutModels": [],
+                                "visualElements": [
+                                  {
+                                    "visualElementModelUniqueKey": "product",
+                                    "label": null,
+                                    "parameters": [
+                                      {
+                                        "name": "accessor",
+                                        "values": [
+                                          ""
+                                        ]
+                                      }
+                                    ],
+                                    "visualElement": null,
+                                    "subRenderings": [
+                                      {
+                                        "parameters": [
+                                          null
+                                        ],
+                                        "rendering": {
+                                          "contexts": [],
+                                          "layoutModels": [],
+                                          "visualElements": [],
+                                          "parameters": null
+                                        }
+                                      }
+                                    ]
+                                  }
+                                ],
+                                "parameters": null
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "visualElementModelUniqueKey": "toolbar_pagination",
+                          "label": "Toolbar with pagination",
+                          "parameters": [
+                            {
+                              "name": "accessor",
+                              "values": [
+                                ""
+                              ]
+                            }
+                          ],
+                          "visualElement": null,
+                          "subRenderings": [
+                            {
+                              "parameters": [
+                                null
+                              ],
+                              "rendering": {
+                                "contexts": [],
+                                "layoutModels": [],
+                                "visualElements": [],
+                                "parameters": null
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "parameters": null
+                    }
+                  }
+                ],
+                "parameters": null
+              }
+            },
+            {
+              "parameters": null,
+              "act": {
+                "format": "CPOActBranching",
+                "contexts": [
+                  {
+                    "choiceIds": [],
+                    "journeySteps": [],
+                    "variantIds": [],
+                    "excludedUseCaseIds": [],
+                    "languages": [],
+                    "queryTexts": [],
+                    "emptyQuery": null,
+                    "fromIndex": null,
+                    "toIndex": null,
+                    "contextItems": [],
+                    "contextParameters": [],
+                    "orContextParameters": null,
+                    "checkOtherContextParametersNotSetExclusive": null,
+                    "checkOtherContextParametersNotSetList": [],
+                    "filters": [],
+                    "orFilters": null,
+                    "checkOtherFiltersNotSetExclusive": null,
+                    "checkOtherFiltersNotSetList": [],
+                    "segmentationUniqueKeys": [],
+                    "scriptConditions": [
+                      {
+                        "expression": "{{template-sub_phrases}}",
+                        "operator": "",
+                        "values": [],
+                        "orCondition": false
+                      }
+                    ],
+                    "orScriptConditions": false
+                  }
+                ],
+                "subActs": [
+                  {
+                    "parameters": [
+                      null
+                    ],
+                    "act": {
+                      "format": "CPOActChapter",
+                      "contexts": [],
+                      "subActs": [],
+                      "journeyStepUniqueKeys": null,
+                      "callToActions": null,
+                      "renderings": [
+                        {
+                          "parameters": [
+                            null
+                          ],
+                          "rendering": {
+                            "contexts": [],
+                            "layoutModels": [],
+                            "visualElements": [
+                              {
+                                "visualElementModelUniqueKey": "title_h1",
+                                "label": "Subphrases title",
+                                "parameters": [
+                                  {
+                                    "name": "title",
+                                    "values": [
+                                      "{\"de\":\"Keine Ergebnisse für alle Ihre Such Wörter für '$.requests[0].searchQuery^', aber hier sind Teil Ergebnisse\",\"en\":\"No results matching  '$.requests[0].searchQuery^', but here are part of the results\"}"
+                                    ]
+                                  }
+                                ],
+                                "visualElement": null,
+                                "subRenderings": [
+                                  {
+                                    "parameters": [
+                                      null
+                                    ],
+                                    "rendering": {
+                                      "contexts": [],
+                                      "layoutModels": [],
+                                      "visualElements": [],
+                                      "parameters": null
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "visualElementModelUniqueKey": "product_list_api",
+                                "label": "Subphrases products",
+                                "parameters": [
+                                  {
+                                    "name": "accessor",
+                                    "values": [
+                                      ""
+                                    ]
+                                  }
+                                ],
+                                "visualElement": null,
+                                "subRenderings": [
+                                  {
+                                    "parameters": [
+                                      null
+                                    ],
+                                    "rendering": {
+                                      "contexts": [],
+                                      "layoutModels": [],
+                                      "visualElements": [
+                                        {
+                                          "visualElementModelUniqueKey": "title_h3_see_all_link",
+                                          "label": "See all for the subphrase",
+                                          "parameters": [
+                                            {
+                                              "name": "title",
+                                              "values": [
+                                                "{\"de\":\"{{sub-phrases-queryText}}\",\"en\":\"{{sub-phrases-queryText}}\"}"
+                                              ]
+                                            },
+                                            {
+                                              "name": "see_all_label",
+                                              "values": [
+                                                "{\"de\":\"sehe alle\",\"en\":\"see all\"}"
+                                              ]
+                                            },
+                                            {
+                                              "name": "see_all_link",
+                                              "values": [
+                                                "{\"de\":\"?q={{sub-phrases-queryText}}\",\"en\":\"?q={{sub-phrases-queryText}}\"}"
+                                              ]
+                                            },
+                                            {
+                                              "name": "accessor",
+                                              "values": [
+                                                "sub-phrases-{{#iterate-sub-phrases-queryText}}{{iterate-sub-phrases-queryText}}{{/iterate-sub-phrases-queryText}}"
+                                              ]
+                                            }
+                                          ],
+                                          "visualElement": null,
+                                          "subRenderings": [
+                                            {
+                                              "parameters": [
+                                                null
+                                              ],
+                                              "rendering": {
+                                                "contexts": [],
+                                                "layoutModels": [],
+                                                "visualElements": [],
+                                                "parameters": null
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "visualElementModelUniqueKey": "product",
+                                          "label": null,
+                                          "parameters": [
+                                            {
+                                              "name": "accessor",
+                                              "values": [
+                                                ""
+                                              ]
+                                            }
+                                          ],
+                                          "visualElement": null,
+                                          "subRenderings": [
+                                            {
+                                              "parameters": [
+                                                null
+                                              ],
+                                              "rendering": {
+                                                "contexts": [],
+                                                "layoutModels": [],
+                                                "visualElements": [],
+                                                "parameters": null
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "parameters": null
+                                    }
+                                  }
+                                ]
+                              }
+                            ],
+                            "parameters": null
+                          }
+                        }
+                      ],
+                      "parameters": null
+                    }
+                  },
+                  {
+                    "parameters": null,
+                    "act": {
+                      "format": "CPOActChapter",
+                      "contexts": [],
+                      "subActs": [],
+                      "journeyStepUniqueKeys": null,
+                      "callToActions": null,
+                      "renderings": [
+                        {
+                          "parameters": [
+                            null
+                          ],
+                          "rendering": {
+                            "contexts": [],
+                            "layoutModels": [],
+                            "visualElements": [
+                              {
+                                "visualElementModelUniqueKey": "title_h1",
+                                "label": "No results title",
+                                "parameters": [
+                                  {
+                                    "name": "title",
+                                    "values": [
+                                      "{\"de\":\"Leider haben wir für '$.requests[0].searchQuery^' nichts gefunden.\",\"en\":\"We are sorry, there are no products for '$.requests[0].searchQuery^'\"}"
+                                    ]
+                                  }
+                                ],
+                                "visualElement": null,
+                                "subRenderings": [
+                                  {
+                                    "parameters": [
+                                      null
+                                    ],
+                                    "rendering": {
+                                      "contexts": [],
+                                      "layoutModels": [],
+                                      "visualElements": [],
+                                      "parameters": null
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "visualElementModelUniqueKey": "title_h3",
+                                "label": "Product suggestion title",
+                                "parameters": [
+                                  {
+                                    "name": "title",
+                                    "values": [
+                                      "{\"de\":\"Das könnte dir auch gefallen\",\"en\":\"You might like\"}"
+                                    ]
+                                  }
+                                ],
+                                "visualElement": null,
+                                "subRenderings": [
+                                  {
+                                    "parameters": [
+                                      null
+                                    ],
+                                    "rendering": {
+                                      "contexts": [],
+                                      "layoutModels": [],
+                                      "visualElements": [],
+                                      "parameters": null
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "visualElementModelUniqueKey": "product_list_api",
+                                "label": "No results products",
+                                "parameters": [
+                                  {
+                                    "name": "accessor",
+                                    "values": [
+                                      "noresults"
+                                    ]
+                                  }
+                                ],
+                                "visualElement": null,
+                                "subRenderings": [
+                                  {
+                                    "parameters": [
+                                      null
+                                    ],
+                                    "rendering": {
+                                      "contexts": [],
+                                      "layoutModels": [],
+                                      "visualElements": [
+                                        {
+                                          "visualElementModelUniqueKey": "product",
+                                          "label": "Dynamic product",
+                                          "parameters": [
+                                            {
+                                              "name": "accessor",
+                                              "values": [
+                                                ""
+                                              ]
+                                            }
+                                          ],
+                                          "visualElement": null,
+                                          "subRenderings": [
+                                            {
+                                              "parameters": [
+                                                null
+                                              ],
+                                              "rendering": {
+                                                "contexts": [],
+                                                "layoutModels": [],
+                                                "visualElements": [],
+                                                "parameters": null
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "parameters": null
+                                    }
+                                  }
+                                ]
+                              }
+                            ],
+                            "parameters": null
+                          }
+                        }
+                      ],
+                      "parameters": null
+                    }
+                  }
+                ],
+                "indexesTrue": [
+                  0
+                ],
+                "indexesFalse": [
+                  1
+                ]
+              }
+            }
+          ],
+          "indexesTrue": [
+            0
+          ],
+          "indexesFalse": [
+            1
+          ]
+        }
+      }
+    ],
+    "parameters": [],
+    "route": "narratives",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  }
+]
