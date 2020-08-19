@@ -44,3 +44,24 @@ Because the default template is being used, it means that the [**$_itemCollectio
 ***
 ## Narrative Layout JSON
 > [{"id":820,"status":null,"uniqueKey":"pdp","aliases":null,"widgets":["related"],"allWidgets":null,"parametersJsonScheme":null,"seoContent":{"title":[{"language":"de","value":""}],"metaTags":[],"h1":[{"language":"de","value":""}],"others":[{"name":"breadcrumbs","value":[{"language":"de","value":""}]}]},"contexts":[],"layoutModels":null,"acts":[{"parameters":[null],"chapter":{"format":"CPOActChapter","contexts":[],"subActs":[],"journeyStepUniqueKeys":null,"callToActions":null,"renderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[{"visualElementModelUniqueKey":"pdp_recommendation_ids","label":"Related","parameters":[{"name":"accessor","values":[""],"value":""},{"name":"type","values":["related"],"value":"related"}],"visualElement":null,"subRenderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[{"visualElementModelUniqueKey":"product","label":null,"parameters":[{"name":"accessor","values":[""],"value":""}],"visualElement":null,"subRenderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[],"parameters":null}}],"startVal":{"accessor":""}}],"parameters":null}}],"startVal":{"accessor":"","type":"related"},"hiddenParams":{}},{"visualElementModelUniqueKey":"pdp_recommendation_ids","label":"Similar","parameters":[{"name":"accessor","values":["similar"],"value":"similar"},{"name":"type","values":["upsell"],"value":"upsell"}],"visualElement":null,"subRenderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[],"parameters":null}}],"startVal":{"accessor":"similar","type":"upsell"},"hiddenParams":{}}],"parameters":null}}],"parameters":null}}],"parameters":[],"route":"narratives","reqParams":null,"$fromServer":false,"parentResource":null,"restangularCollection":false,"isSelected":true}]
+
+
+***
+#  Extending the PDP narrative
+With the use of the "accessor" property on the Layout Block, it is possible to request content from multiple widgets/choices.
+This is particularly useful for the product detail page: with one request, both similar&related&upsell&accessories content can be accessed.
+It is simply required to:
+ 1. replicate the title+product listing duo in your narrative structure
+ 2. set the proper "accessor"
+
+Based on the JSON Narrative Layout provided above, the Upsell block can be integrated by:
+ 1. Duplicate the [Related](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php) block sample
+ 2. Update the base class to Magento\Catalog\Block\Product\ProductList\Upsell.
+ 3. Update the DI.
+No other changes required.
+
+## How is this possible?
+
+With the use of [API Call registry](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L7) the response can be accessed across blocks.
+
+The block will know to access the right collection for the widget/context by [checking the block property "type"](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php#L167). This is defined in the Magento2 layout integration of the PDP recommendations.
