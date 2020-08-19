@@ -9,5 +9,5 @@ In order to receive the relevant tracking information, the proper [markups **mus
 ## Integration
 Add the [tracker template](https://github.com/boxalino/rtux-magento2/blob/master/view/frontend/templates/tracker.phtml) on the layout (as seen [via default.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/layout/default.xml#L13))
 
-
+## Technical references
 For more information or extended use-cases, please consult the [JS Tracker API documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API)
