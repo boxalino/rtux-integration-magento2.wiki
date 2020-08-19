@@ -9,4 +9,10 @@ Before continuing, make sure that:
 
 Per request, the official **Narrative API Technical References** can be provided.
 
-The wiki same as the guideline samples has a status of _work in progress_.
+## Before you start
+Before any API call can be done, the following dependencies have to be declared:
+
+1. [Install the data exporter](https://github.com/boxalino/exporter-magento2), [configure](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/crontab.xml) and do a full export
+2. [Enable the tracker](https://github.com/boxalino/rtux-integration-magento2/wiki/Tracker)
+3. Declare the [Response Registry](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L7)
+4. Declare the [Sorting model](https://github.com/boxalino/rtux-integration-magento2/wiki/Sorting)
