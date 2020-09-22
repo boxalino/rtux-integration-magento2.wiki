@@ -6,8 +6,9 @@ The API narrative tracker is able to follow user-activity, to closely track what
 In order to receive the relevant tracking information, the proper [markups **must** be used in the templates](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API#Narrative-HTML-markup-requirements).
 
 If your integration relies on the default theme files, please apply the markups on:
-** Magento_Catalog::product/list.phtml (search, navigation)
-** Magento_Catalog::product/list/items.phtml (cross-sell/up-sell/related/etc)
+
+* Magento_Catalog::product/list.phtml (search, navigation)
+* Magento_Catalog::product/list/items.phtml (cross-sell/up-sell/related/etc)
 
 ## Integration
 
