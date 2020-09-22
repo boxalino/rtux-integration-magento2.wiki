@@ -24,6 +24,9 @@ The logic of each tracked event is part of the widget requirements; The benefit 
 
 3. Add the [events.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/events.xml) for the order and login events
 
+The order event is tracked server-side with the use of an observer; the event to which is linked can be updated based on your checkout strategy.
+For the login event - a cookie is set to let the front-end JS tracker know to send the event; the cookie is then deleted;
+
 4. Create a [tracker template](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/templates/tracker.phtml) to initialize the tracker widget
 
 5. Enable the tracker on front-end by [updating the requirejs-config](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/requirejs-config.js#L5) and adding the template to [layout.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/layout/default.xml#L15)
