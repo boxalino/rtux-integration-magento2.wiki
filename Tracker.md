@@ -15,9 +15,11 @@ If your integration relies on the default theme files, please apply the markups 
 **the tracker logic is provided in the framework layer; the integration layer is used to activate or update**
 
 1. Planning for the integration
+
 The following events are available: [page view, category view, product view, search event, add to basket, login and order](https://github.com/boxalino/rtux-magento2/tree/master/view/frontend/web/js/tracker/events). These are not enabled by default but are part of a [widget (ex:rtuxApiTracker)](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/web/js/rtuxApiTracker.js) - part of the integration layer. 
 
 2. Create the [rtuxApiTracker JS](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/web/js/rtuxApiTracker.js) in the integration repo
+
 The logic of each tracked event is part of the widget requirements; The benefit is that you can create custom logic if the project does not follow Magento2 standards.
 
 3. Add the [events.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/events.xml) for the order and login events
