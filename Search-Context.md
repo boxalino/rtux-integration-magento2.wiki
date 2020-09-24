@@ -66,7 +66,7 @@ In order to replace the content of "search.result", the template is being update
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/listing.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/listing.phtml"
         ]
       },
       {
@@ -130,7 +130,7 @@ In order to replace the content of "search.result", the template is being update
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/element/title-h1.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/element/title-h1.phtml"
         ]
       },
       {
@@ -158,7 +158,7 @@ In order to replace the content of "search.result", the template is being update
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/item.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/item.phtml"
         ]
       },
       {
@@ -228,7 +228,7 @@ In order to replace the content of "search.result", the template is being update
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/pagination.phtml"
+         "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/pagination.phtml"
         ]
       }
     ],
@@ -274,7 +274,7 @@ In order to replace the content of "search.result", the template is being update
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/sorter.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/sorter.phtml"
         ]
       },
       {
@@ -326,7 +326,7 @@ In order to replace the content of "search.result", the template is being update
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
         ]
       }
     ],
@@ -348,7 +348,7 @@ In order to replace the content of "search.result", the template is being update
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/element/title-h3.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/element/title-h3.phtml"
         ]
       },
       {
@@ -406,7 +406,7 @@ In order to replace the content of "search.result", the template is being update
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/element/title-h1.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/element/title-h1.phtml"
         ]
       }
     ],
@@ -446,7 +446,7 @@ In order to replace the content of "search.result", the template is being update
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/element/title-h3-see-all-link.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/element/title-h3-see-all-link.phtml"
         ]
       }
     ],
@@ -492,7 +492,7 @@ In order to replace the content of "search.result", the template is being update
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
         ]
       }
     ],
@@ -581,7 +581,7 @@ In order to replace the content of "search.result", the template is being update
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
         ]
       }
     ],
