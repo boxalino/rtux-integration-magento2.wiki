@@ -59,7 +59,7 @@ For this use-case it has been used [the generic template](https://github.com/box
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/listing.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/listing.phtml"
         ]
       },
       {
@@ -106,7 +106,7 @@ For this use-case it has been used [the generic template](https://github.com/box
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/item.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/item.phtml"
         ]
       },
       {
@@ -153,7 +153,7 @@ For this use-case it has been used [the generic template](https://github.com/box
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/element/title-h3.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/element/title-h3.phtml"
         ]
       },
       {
