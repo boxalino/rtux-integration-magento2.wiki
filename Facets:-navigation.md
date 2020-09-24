@@ -67,7 +67,7 @@ For the context of search/navigation (where the layered navigation is typically 
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/layered-navigation/layer/filter.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/layered-navigation/layer/filter.phtml"
         ]
       }
     ],
@@ -101,7 +101,7 @@ For the context of search/navigation (where the layered navigation is typically 
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/layered-navigation/layer/state.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/layered-navigation/layer/state.phtml"
         ]
       },
       {
@@ -141,7 +141,7 @@ For the context of search/navigation (where the layered navigation is typically 
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/layered-navigation/navigation.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/layered-navigation/navigation.phtml"
         ]
       },
       {
