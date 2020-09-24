@@ -79,7 +79,7 @@ Now you are ready to use the top facets in the view. Just add the new element to
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/layered-navigation/top.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/layered-navigation/top.phtml"
         ]
       },
       {
@@ -165,7 +165,7 @@ Now you are ready to use the top facets in the view. Just add the new element to
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/layered-navigation/layer/filter.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/layered-navigation/layer/filter.phtml"
         ]
       }
     ],
