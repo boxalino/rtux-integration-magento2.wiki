@@ -94,13 +94,7 @@ These are the layout blocks for a default setup:
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 972,
@@ -118,7 +112,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/listing.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/catalog/product/listing.phtml"
         ]
       },
       {
@@ -146,13 +140,7 @@ These are the layout blocks for a default setup:
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 973,
@@ -182,7 +170,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/element/title-h1.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/element/title-h1.phtml"
         ]
       },
       {
@@ -192,13 +180,7 @@ These are the layout blocks for a default setup:
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 974,
@@ -226,13 +208,7 @@ These are the layout blocks for a default setup:
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 976,
@@ -244,7 +220,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/item.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/catalog/product/list/item.phtml"
         ]
       },
       {
@@ -272,13 +248,7 @@ These are the layout blocks for a default setup:
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 977,
@@ -314,17 +284,11 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/pagination.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/catalog/product/list/toolbar/pagination.phtml"
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 978,
@@ -360,7 +324,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/sorter.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/catalog/product/list/toolbar/sorter.phtml"
         ]
       },
       {
@@ -370,13 +334,7 @@ These are the layout blocks for a default setup:
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 979,
@@ -412,17 +370,11 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/catalog/product/list/toolbar.phtml"
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 980,
@@ -434,7 +386,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/element/title-h3.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/element/title-h3.phtml"
         ]
       },
       {
@@ -456,13 +408,7 @@ These are the layout blocks for a default setup:
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 981,
@@ -492,17 +438,11 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/element/title-h1.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/element/title-h1.phtml"
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 982,
@@ -532,17 +472,11 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/element/title-h3-see-all-link.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/element/title-h3-see-all-link.phtml"
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 983,
@@ -570,13 +504,7 @@ These are the layout blocks for a default setup:
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 984,
@@ -612,7 +540,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/catalog/product/list/toolbar.phtml"
         ]
       }
     ],
@@ -659,13 +587,7 @@ These are the layout blocks for a default setup:
           "parameters": null
         }
       }
-    ],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    ]
   },
   {
     "id": 985,
@@ -701,7 +623,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/catalog/product/list/toolbar.phtml"
         ]
       }
     ],
@@ -723,13 +645,7 @@ These are the layout blocks for a default setup:
           "parameters": null
         }
       }
-    ],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    ]
   },
   {
     "id": 986,
@@ -777,7 +693,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/layered-navigation/top.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/layered-navigation/top.phtml"
         ]
       },
       {
@@ -816,13 +732,7 @@ These are the layout blocks for a default setup:
           "parameters": null
         }
       }
-    ],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    ]
   },
   {
     "id": 987,
@@ -846,17 +756,11 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/layered-navigation/layer/filter.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/layered-navigation/layer/filter.phtml"
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 988,
@@ -880,7 +784,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/layered-navigation/layer/state.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/layered-navigation/layer/state.phtml"
         ]
       },
       {
@@ -890,13 +794,7 @@ These are the layout blocks for a default setup:
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 989,
@@ -920,7 +818,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/layered-navigation/navigation.phtml"
+          "BoxalinoClientProject_BoxalinoIntegration::api/layered-navigation/navigation.phtml"
         ]
       },
       {
@@ -995,13 +893,7 @@ These are the layout blocks for a default setup:
           "parameters": null
         }
       }
-    ],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    ]
   },
   {
     "id": 998,
@@ -1023,13 +915,7 @@ These are the layout blocks for a default setup:
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   },
   {
     "id": 999,
@@ -1057,13 +943,7 @@ These are the layout blocks for a default setup:
         ]
       }
     ],
-    "subRenderings": [],
-    "route": "visual-elements",
-    "reqParams": null,
-    "$fromServer": true,
-    "parentResource": null,
-    "restangularCollection": false,
-    "isSelected": true
+    "subRenderings": []
   }
 ]`
 
