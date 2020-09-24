@@ -118,7 +118,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/listing.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/listing.phtml"
         ]
       },
       {
@@ -182,7 +182,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/element/title-h1.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/element/title-h1.phtml"
         ]
       },
       {
@@ -244,7 +244,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/item.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/item.phtml"
         ]
       },
       {
@@ -314,7 +314,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/pagination.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/pagination.phtml"
         ]
       }
     ],
@@ -360,7 +360,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/sorter.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/sorter.phtml"
         ]
       },
       {
@@ -412,7 +412,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
         ]
       }
     ],
@@ -434,7 +434,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/element/title-h3.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/element/title-h3.phtml"
         ]
       },
       {
@@ -492,7 +492,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/element/title-h1.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/element/title-h1.phtml"
         ]
       }
     ],
@@ -532,7 +532,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/element/title-h3-see-all-link.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/element/title-h3-see-all-link.phtml"
         ]
       }
     ],
@@ -612,7 +612,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
         ]
       }
     ],
@@ -701,7 +701,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
         ]
       }
     ],
@@ -777,7 +777,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/layered-navigation/top.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/layered-navigation/top.phtml"
         ]
       },
       {
@@ -846,7 +846,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/layered-navigation/layer/filter.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/layered-navigation/layer/filter.phtml"
         ]
       }
     ],
@@ -880,7 +880,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/layered-navigation/layer/state.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/layered-navigation/layer/state.phtml"
         ]
       },
       {
@@ -920,7 +920,7 @@ These are the layout blocks for a default setup:
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/layered-navigation/navigation.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/layered-navigation/navigation.phtml"
         ]
       },
       {
