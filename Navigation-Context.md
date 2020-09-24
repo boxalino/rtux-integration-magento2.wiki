@@ -67,7 +67,7 @@ https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Navi
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/listing.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/listing.phtml"
         ]
       },
       {
@@ -113,7 +113,7 @@ https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Navi
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/item.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/item.phtml"
         ]
       },
       {
@@ -183,7 +183,7 @@ https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Navi
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/pagination.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/pagination.phtml"
         ]
       }
     ],
@@ -229,7 +229,7 @@ https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Navi
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/sorter.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar/sorter.phtml"
         ]
       },
       {
@@ -281,7 +281,7 @@ https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Navi
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
         ]
       }
     ],
@@ -327,7 +327,7 @@ https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Navi
       {
         "name": "template",
         "values": [
-          "Boxalino_RealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
+          "BoxalinoClientProject_BoxalinoRealTimeUserExperienceIntegration::api/catalog/product/list/toolbar.phtml"
         ]
       }
     ],
