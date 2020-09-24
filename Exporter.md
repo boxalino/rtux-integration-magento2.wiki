@@ -24,7 +24,7 @@ The export options have been designed as generic Magento 2 indexers. They can be
 The exporter can be executed with the use of the Magento cron jobs.
 
 1. Edit & save the Boxalino Exporter configurations in your Magento Store Configurations.
-2. Create a crontab.xml in which the crons can be defined. *Pay attention to the scheduler times*
+2. Create a [crontab.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/crontab.xml) in which the crons can be defined. *Pay attention to the scheduler times*
 ```
 <group id="default">
   <job name="boxalino_exporter_delta" instance="Boxalino\Exporter\Model\Indexer\Delta" method="execute">
