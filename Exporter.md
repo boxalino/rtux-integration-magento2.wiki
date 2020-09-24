@@ -3,7 +3,7 @@ The Magento2 data exporter is isolated in [a dedicated repository](https://githu
 ## About the data synchronization
 
 With the use of the Boxalino account it is possible to create 2 data indexes: *production* (your live setup) and *development* (staging area).
-The account name, password and the data index have to be configured in the plugin.
+**The account name, password and the data index have to be configured in the data-exporter repository as well.**
 
 > In case you plan on using both data indexes, there is a _timing_ restriction: the development data index must be updated at least 2 hours after the production index.
 
