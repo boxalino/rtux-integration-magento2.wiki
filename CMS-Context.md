@@ -1,3 +1,5 @@
+**Before you continue, make sure the [required integration steps](https://github.com/boxalino/rtux-integration-magento2/wiki#before-you-start) have been completed.**
+
 The CMS context can be used on any page in your e-shop.
 The content of the response depends 100% on your design and layout blocks desired.
 
