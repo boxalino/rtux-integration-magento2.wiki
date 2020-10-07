@@ -1,3 +1,4 @@
+**Before you continue, make sure the [required integration steps](https://github.com/boxalino/rtux-integration-magento2/wiki#before-you-start) have been completed.**
 
 The proposed integration of the autocomplete requires to have an up-to-date Boxalino data-index (especially price if it is part of your design);
 Unlike the other features, the autocomplete integration is fully front-end driven.
