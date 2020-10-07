@@ -1,3 +1,5 @@
+**Before you continue, make sure the [required integration steps](https://github.com/boxalino/rtux-integration-magento2/wiki#before-you-start) have been completed.**
+
 The _navigation context_ is about replacing category views with API response blocks.
 The Boxalino widget is **navigation** and other properties are inherited from the request & Magento2 configurations (hitCount, sorting, facets etc)
 
