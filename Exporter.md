@@ -1,3 +1,5 @@
+**Before you continue, make sure the [required integration steps](https://github.com/boxalino/rtux-integration-magento2/wiki#before-you-start) have been completed.**
+
 The Magento2 data exporter is isolated in [a dedicated repository](https://github.com/boxalino/exporter-magento2) which can be used as a dependency for the integration layer.
 
 ## About the data synchronization
