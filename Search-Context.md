@@ -1,3 +1,5 @@
+**Before you continue, make sure the [required integration steps](https://github.com/boxalino/rtux-integration-magento2/wiki#before-you-start) have been completed. **
+
 The _search context_ is about replacing search view/response with API response blocks.
 The Boxalino widget is **search**. The rest of the properties are inherited from the request & Magento2 configurations (hitCount, sorting, facets etc)
 
