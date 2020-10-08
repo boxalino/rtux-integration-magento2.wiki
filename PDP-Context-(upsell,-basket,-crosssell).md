@@ -1,3 +1,5 @@
+**Before you continue, make sure the [required integration steps](https://github.com/boxalino/rtux-integration-magento2/wiki#before-you-start) have been completed.**
+
 The PDP context is used in order to access recommendations customized for the product items defined as the "item contexts"(ex: crosssell, upsell, basket, etc)
 The content of the response depends 100% on your design and layout blocks desired.
 
