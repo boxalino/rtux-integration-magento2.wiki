@@ -19,5 +19,5 @@ This can be done by:
    * [configure delta runs](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/crontab.xml) -- if needed
    * triggering a full export `php bin/magento indexer:reindex boxalino_exporter` 
 2. Declare the [Response Registry](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L7) (used to store the API response and access it for further blocks & layout regions)
-3. Declare the [Sorting model](https://github.com/boxalino/rtux-integration-magento2/wiki/Sorting)
+3. Declare the [Sorting interface](https://github.com/boxalino/rtux-integration-magento2/wiki/Sorting) 
 4. [Activate the tracker](https://github.com/boxalino/rtux-integration-magento2/wiki/Tracker)
