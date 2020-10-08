@@ -7,7 +7,7 @@ Before continuing, make sure that:
 2. the Boxalino account has an active data index (be it development or production)
 3. the working setup is using the appropriate configurations (dev/test flags, API key, account name, etc)
 
-Per request, the official **Narrative API Technical References** can be provided.
+The API can be directly called by following [the official **Narrative API Technical References**](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8749643/Narrative+API+-+Technical+Reference)
 
 ## Before you start
 Before any API call can be done, the following prerequisites have to be reviewed:
