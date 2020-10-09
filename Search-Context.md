@@ -18,6 +18,8 @@ Templates and block types have been provided as well but the decision to re-use 
 2. pagination
 3. sorting 
 
+**More documentation on the provided elements is available in the [framework wiki](https://github.com/boxalino/rtux-magento2/wiki).**
+
 ## Steps
 In order to enable Boxalino search, the following steps are needed:
 
