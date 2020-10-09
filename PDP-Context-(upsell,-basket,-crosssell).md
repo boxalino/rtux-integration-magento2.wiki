@@ -32,13 +32,25 @@ The filters list can be changed by rewriting the _addFilters(RequestInterface $r
 
 _FYI: the **ItemRequestDefinitionInterface** must be defined on the context due to the nature of the context: product-based._
 
-### 2. [Create the Related block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php) 
+### 2.A Strategy A: [Create the Related block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php) 
 To keep things simple, the default Magento2 Related block is used as a parent in order to also ensure a safe fallback strategy.
 As always, [the required context definition properties](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php#L116) must be set: widget, hit count and *product item id*.
 
 Because the default template is being used, it means that the [**$_itemCollection**](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php#L156) property must be replaced with the Narrative API response. In case there are more widget requests within the Narrative Layout definition - the collection is accessed depending on the "recommendation" type (same as it is used in the template)
 
-### 3. [Update the DI](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L5)
+### 3.A [Update the DI](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L5)
+
+### 2.B Strategy B: [Create the View block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/View.php) 
+This strategy implies to create **virtual types** for every recommendation type to be enabled on your layout (for the product view context).
+
+To keep things simple, [an extension of default Magento2 View](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/View.php) block is used as a parent in order to have access to default functions.
+As always, [the required context definition properties](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php#L116) must be set: widget, hit count and *product item id*.
+
+Because the default template is being used, it means that the [**getItems(), getItemCollection(), getAllItems()**](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/View.php#L154) functions must be available.
+
+In case there are more widget requests within the Narrative Layout definition - the collection is accessed depending on the ["recommendation" type](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/View.php#L257) (same as it is used in the template)
+
+### 3.B [Declare the virtual types & update the preferences](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/di.xml#L23)
 
 ***
 #  Extending the PDP narrative
