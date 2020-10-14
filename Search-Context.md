@@ -20,6 +20,17 @@ Templates and block types have been provided as well but the decision to re-use 
 
 **More documentation on the provided elements is available in the [framework wiki](https://github.com/boxalino/rtux-magento2/wiki).**
 
+### The Search strategy
+
+During a search request, there are 3 available scenarios for a response:
+1. there are matches for the search query (or a corrected search query) - a list of products & facets to be displayed
+2. there are sub-phrases matches - multiple lists of products to be displayed (per each sub-query match)
+3. there are no matches - a list of "noresults" recommendations is returned
+
+Based on the described branches, the **search layout is a conditional layout.**
+In the integration guidelines all 3 scenarios are part of the narrative layout.
+
+
 ## Steps
 In order to enable Boxalino search, the following steps are needed:
 
