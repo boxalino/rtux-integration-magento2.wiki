@@ -28,7 +28,7 @@ The logic of each tracked event is part of the widget requirements; The benefit 
 
 The _order event_ is tracked server-side with the use of an [observer](https://github.com/boxalino/rtux-magento2/blob/master/Observer/TrackEventPurchaseObserver.php); the event to which is linked can be updated based on your checkout strategy.
 
-For the _login event_ - [a cookie is set](https://github.com/boxalino/rtux-magento2/blob/master/Observer/TrackCookieLoginObserver.php) to let the front-end JS tracker know to send the event; the cookie is then deleted;
+For the _login event_ is tracked with the use of an [observer](https://github.com/boxalino/rtux-magento2/blob/master/Observer/TrackEventLoginObserver.php)
 
 4. Create a [tracker template](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/templates/tracker.phtml) to initialize the tracker widget
 
