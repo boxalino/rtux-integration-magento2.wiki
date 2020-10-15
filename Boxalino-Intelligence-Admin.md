@@ -50,7 +50,7 @@ To check which facets are active for the TPO (search, navigation, etc) - go to [
 Once new facets are added, check the "Deploy" steps.
 
 ## Deploy
-In order for the content to be available on the API request with `**"test":true**` - please click on the button "Test" on the views.
+In order for the content to be available on the API request with `**"test":true**` - please click on the button **"Test"** on the views.
 
 In order for the content to be part of the API response for the `**"test":false**` - please go to [Deployment >> Publishing](https://intelligence.bx-cloud.com/#/app/publishing) and click on **"Publish All"**
 
