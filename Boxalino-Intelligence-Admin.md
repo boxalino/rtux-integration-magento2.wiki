@@ -15,7 +15,7 @@ As an integrator, there are 2 ways of creating layout block:
 
 For any integration use-case, [sample JSON elements are provided](https://github.com/boxalino/rtux-integration-magento2/wiki/JSON-Guidelines-(Complete)#marketing--layout-block) which can be imported once the namespace for templates/blocks/models has been updated.
 
-Once new layout blocks are added, check the "Deploy" steps.
+> Once new layout blocks are added, check the "Deploy" steps.
 
 ### Narratives
 The Narratives layouts are located in the [Marketing >> Narratives menu](https://intelligence.bx-cloud.com/#/app/narratives)
@@ -28,7 +28,7 @@ For any integration use-case, [sample JSON narratives layouts are provided](http
 
 The Layout Blocks are used in order to create your narrative layout.
 
-Once new narratives are added, check the "Deploy" steps.
+> Once new narratives are added, check the "Deploy" steps.
 
 ### Template Resources
 Template resources are used in order to access dynamic content.
@@ -47,7 +47,7 @@ Configuring the facets in IA will have a list of benefits:
 
 To check which facets are active for the TPO (search, navigation, etc) - go to [Merchandising >> Facets](https://intelligence.bx-cloud.com/#/app/facets)
 
-Once new facets are added, check the "Deploy" steps.
+> Once new facets are added, check the "Deploy" steps.
 
 ## Deploy
 In order for the content to be available on the API request with `**"test":true**` - please click on the button **"Test"** on the views.
