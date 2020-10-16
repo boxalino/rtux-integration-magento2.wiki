@@ -12,6 +12,8 @@ The content of the response depends 100% on your design and layout blocks desire
 ## Integration description
 _In the **Layout Blocks JSON** & **Narrative Layout JSON** sample provided , a "home" widget will be added to the home page (ex: a list of products)._
 
+**The provided JSON samples for the Narrative layout and the Layout blocks must be imported in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin)**
+
 ## Steps
 In order to add a CMS block or create a CMS page containing an API request, the following steps are needed:
 
