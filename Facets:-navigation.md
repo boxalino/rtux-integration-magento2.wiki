@@ -5,6 +5,8 @@ For this purpose, the facets Layout Block used for navigation has configured the
 
 For the technical insight into Magento2 navigation system and the provided API elements, please check the [Layered Navigation wiki](https://github.com/boxalino/rtux-magento2/wiki/Layered-Navigation)
 
+**The provided JSON samples for the Narrative layout and the Layout blocks must be imported in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin)**
+
 # Integration
 
 When a search/navigation/etc request is done, the API request happens from the **"content/main"** referenceContainer.
