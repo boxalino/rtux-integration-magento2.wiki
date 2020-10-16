@@ -4,6 +4,8 @@ Per Magento2 LayeredNavigation default layout, the facets are located in the "le
 For this purpose, the facets Layout Block used for navigation has configured the property **"position":"left"** .
 More on this topic in the ["Facets: Navigation" wiki](https://github.com/boxalino/rtux-integration-magento2/wiki/Facets:-navigation)
 
+**The provided JSON samples for the Narrative layout and the Layout blocks must be imported in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin)**
+
 ## Top facets
 
 With the use of the property **"position":"top"** - the content can be accessed from the API response parameter **"top"** instead of _"blocks"_.
