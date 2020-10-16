@@ -33,4 +33,4 @@ When your own integration repository has been created, please share the **namesp
 
 For more details (sorting, facets, etc) please check the available documentation.
 
-**The provided JSON samples for the Narrative layout and the Layout blocks must be imported in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin)**
+**The provided JSON samples for the Narrative layout and the Layout blocks are found in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin)**
