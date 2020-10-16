@@ -1,8 +1,11 @@
-### Upon agreement, our team can _assist_ a quick deploy setup for your integration process kick-off.
+### Upon agreement, our team can _assist_ a full-feature deploy setup for your integration process kick-off.
 
 When your own integration repository has been created, please share the **namespace** in order for your Boxalino contact to load the Layout Blocks and set the default narrative layouts in the account. Reach out on Slack whenever this is done.
 
+
 1. Copy the integration repository [src](https://github.com/boxalino/rtux-integration-magento2/) in **your own private repository/project codebase**
+
+**The full integration codebase must be copied ONLY if a full-feature test is desired. Otherwise, create a simple Magento2 repository and follow the integration order per your project features requirement.**
 
 2. Change the namespace by:
     * update your project`s the composer.json dependencies and psr-4 declaration as seen on [composer.json](https://github.com/boxalino/rtux-integration-magento2/blob/master/composer.json)
