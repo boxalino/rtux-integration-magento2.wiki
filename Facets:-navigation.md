@@ -37,7 +37,7 @@ For the context of search/navigation (where the layered navigation is typically 
 
 ***
 # Layout Block JSON
->[
+`[
   {
     "id": 987,
     "uniqueKey": "facet_renderer_api",
@@ -226,4 +226,4 @@ For the context of search/navigation (where the layered navigation is typically 
     "restangularCollection": false,
     "isSelected": true
   }
-]
+]`
