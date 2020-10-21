@@ -46,7 +46,7 @@ For this use-case it has been used [the generic template](https://github.com/box
 ***
 ## Layout Blocks JSON
 
-> [
+`[
   {
     "id": 810,
     "uniqueKey": "product_list_api",
@@ -187,12 +187,12 @@ For this use-case it has been used [the generic template](https://github.com/box
     "restangularCollection": false,
     "isSelected": true
   }
-]
+]`
 
 
 ***
 ## Narrative Layout JSON
-> [
+`[
   {
     "id": 816,
     "status": null,
@@ -347,4 +347,4 @@ For this use-case it has been used [the generic template](https://github.com/box
     "restangularCollection": false,
     "isSelected": true
   }
-]
+]`
