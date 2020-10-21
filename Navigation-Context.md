@@ -56,7 +56,7 @@ https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Navi
 ***
 ## Layout Blocks JSON
 
->[
+`[
   {
     "id": 972,
     "uniqueKey": "product_list_api",
@@ -452,12 +452,12 @@ https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Navi
     "restangularCollection": false,
     "isSelected": true
   }
-]
+]`
 
 ***
 ## Narrative Layout JSON
 
->[
+`[
   {
     "id": 884,
     "status": null,
@@ -709,4 +709,4 @@ https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Navi
     "restangularCollection": false,
     "isSelected": true
   }
-]
+]`
