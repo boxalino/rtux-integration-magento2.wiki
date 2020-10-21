@@ -66,7 +66,7 @@ In order to replace the content of "search.result", the template is being update
 ***
 ## Layout Blocks JSON
 
-> [
+`[
   {
     "id": 972,
     "uniqueKey": "product_list_api",
@@ -628,12 +628,12 @@ In order to replace the content of "search.result", the template is being update
     "restangularCollection": false,
     "isSelected": true
   }
-]
+]`
 
 ***
 ## Narrative Layout JSON
 
-> [
+`[
   {
     "id": 883,
     "status": null,
@@ -1276,4 +1276,4 @@ In order to replace the content of "search.result", the template is being update
     "restangularCollection": false,
     "isSelected": true
   }
-]
+]`
