@@ -34,7 +34,7 @@ Have a look at the [top facets template](https://github.com/boxalino/rtux-integr
 
 Now you are ready to use the top facets in the view. Just add the new element to the desired narrative layout.
 
->[
+`[
   {
     "id": 986,
     "uniqueKey": "facet_top_api",
@@ -179,4 +179,4 @@ Now you are ready to use the top facets in the view. Just add the new element to
     "restangularCollection": false,
     "isSelected": true
   }
-]
+]`
