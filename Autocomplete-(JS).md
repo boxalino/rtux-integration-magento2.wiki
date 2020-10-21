@@ -54,7 +54,7 @@ In order to receive a response, the narrative has to be present in Boxalino Inte
 ***
 ## Layout Blocks JSON
 
-> [
+`[
   {
     "id": 970,
     "uniqueKey": "autocomplete_suggestion_list",
@@ -191,12 +191,12 @@ In order to receive a response, the narrative has to be present in Boxalino Inte
     "restangularCollection": false,
     "isSelected": true
   }
-]
+]`
 
 ***
 ## Narrative Layout JSON
 
-> [
+`[
   {
     "id": 886,
     "status": null,
@@ -396,4 +396,4 @@ In order to receive a response, the narrative has to be present in Boxalino Inte
     "restangularCollection": false,
     "isSelected": true
   }
-]
+]`
