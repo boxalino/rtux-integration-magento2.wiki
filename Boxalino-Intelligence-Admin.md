@@ -50,7 +50,11 @@ To check which facets are active for the TPO (search, navigation, etc) - go to [
 > Once new facets are added, check the ["Deploy"](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin#deploy) steps.
 
 ## Deploy
-In order for the content to be available on the API request with `**"test":true**` - please click on the button **"Test"** on the views.
+_The API request has 2 modes: test and production._
 
-In order for the content to be part of the API response for the `**"test":false**` - please go to [Deployment >> Publishing](https://intelligence.bx-cloud.com/#/app/publishing) and click on **"Publish All"**
+When the API request has the flag: **test**:**true** - it is enough to only click on the button **"Test"** on the views (Narrative, Layout Block, TPO)
+
+When the API request has the flag: **test**:**false** - after clicking on "Test" on the view, please go to [Deployment >> Publishing](https://intelligence.bx-cloud.com/#/app/publishing) and click on **"Publish All"*
+
+There is a 5min cache until the changes are available.
 
