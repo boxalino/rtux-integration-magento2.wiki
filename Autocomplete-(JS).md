@@ -20,14 +20,16 @@ The proposed strategy is as follows:
 
 ### Prerequisites
 **Set the return fields for autocomplete (if missing)**
-Autocomplete acts as a "search" sub-request so it does not have a widget of it`s own in Boxalino Intelligence Admin.
-By default, only the product ID will be part of the response. 
-In order to change that, you have to add an optimization strategy to the *search* widget.
+Autocomplete acts as a "**search**" sub-request so it does not have a widget of it`s own in Boxalino Intelligence Admin.
+By default, _only the product ID_ will be part of the response. 
+In order to change that, you can add an optimization strategy to the *search* widget.
 
-    1. Open the "search" widget in Boxalino Intelligence Admin
-    2. Add the use-case: "Add return fields (simple)"
-    3. Write the fields required for the autocomplete response.
-    4. Save & test, save and then publish
+1. Open the "search" widget in Boxalino Intelligence Admin
+2. Add the use-case: "Add return fields (simple)"
+3. Write the fields required for the autocomplete response.
+4. Save & test, save
+5. Publish (if production ready)
+
 Optionally, you can just import the provided JSON for _optimization strategy_ in the search widget.
 
 ## Steps
