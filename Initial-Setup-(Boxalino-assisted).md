@@ -10,7 +10,7 @@ The dependencies have to be added to your project (based on the tags/branchs dec
 * `php bin/magento module:enable Boxalino_RealTimeUserExperience Boxalino_Exporter`
 
 ### Setup
-1. Copy the integration repository [src](https://github.com/boxalino/rtux-integration-magento2/) in **your own private repository/project codebase**
+1. Copy (not clone) [the integration repository](https://github.com/boxalino/rtux-integration-magento2/) in **your own private repository/project codebase**
 
 **The full integration codebase must be copied ONLY if a full-feature test is desired. Otherwise, create a simple Magento2 repository and follow the integration order per your project features requirement.**
 
