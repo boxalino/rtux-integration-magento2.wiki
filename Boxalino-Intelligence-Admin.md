@@ -15,7 +15,7 @@ As an integrator, there are 2 ways of creating layout block:
 
 For any integration use-case, [sample JSON elements are provided](https://github.com/boxalino/rtux-integration-magento2/wiki/JSON-Guidelines-(Complete)#marketing--layout-block) which can be imported once the namespace for templates/blocks/models has been updated.
 
-> Once new layout blocks are added, check the "Deploy" steps.
+> Once new layout blocks are added, check the ["Deploy"](link) steps.
 
 ### Narratives
 The Narratives layouts are located in the [Marketing >> Narratives menu](https://intelligence.bx-cloud.com/#/app/narratives)
