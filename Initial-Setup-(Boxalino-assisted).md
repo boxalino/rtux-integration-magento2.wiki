@@ -2,6 +2,11 @@
 
 When your own integration repository has been created, please share the **namespace** in order for your Boxalino contact to load the Layout Blocks and set the default narrative layouts in the account. Reach out on Slack whenever this is done.
 
+### Prerequisites
+The dependencies have to be added to your project (based on the tags/branchs` declared dependencies):
+    * `composer require boxalino/rtux-magento2` (add version if restricted)
+    * `composer require boxalino/exporter-magento` (add version if restricted)
+    * `php bin/magento module:enable Boxalino_RealTimeUserExperience Boxalino_Exporter`
 
 1. Copy the integration repository [src](https://github.com/boxalino/rtux-integration-magento2/) in **your own private repository/project codebase**
 
@@ -16,8 +21,6 @@ When your own integration repository has been created, please share the **namesp
 3. **Communicate your project namespace** back to Boxalino. We will load the [_elements JSON_](https://github.com/boxalino/rtux-integration-magento2/wiki/JSON-Guidelines-(Complete)) and load the default narrative layouts in your account (step 4 in the [Integration Setup](https://github.com/boxalino/rtux-integration-magento2#setup-for-localtesting-purposes))
 
 4. Activate the plugins (Magento2 way)
-    * `php bin/magento module:enable Boxalino_RealTimeUserExperience`
-    * `php bin/magento module:enable Boxalinot_Exporter`
     * your plugin activation
 
 5. Generic Magento2 deployment events (flush cache / run setup:upgrade / setup:di:compile depending on your environment/ re-compile the theme)
