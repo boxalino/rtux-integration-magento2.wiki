@@ -30,7 +30,7 @@ In order to change that, you can add an optimization strategy to the *search* wi
 4. Save & test, save
 5. Publish (if production ready)
 
-Optionally, you can just import the provided JSON for _optimization strategy_ in the search widget.
+Optionally, you can just import the provided JSON for [_optimization strategy_](https://github.com/boxalino/rtux-integration-magento2/wiki/Autocomplete-(JS)#optimization-strategy-add-return-fields) in the search widget.
 
 ## Steps
 In order to enable Boxalino JS autocomplete requests, the following steps must be followed:
