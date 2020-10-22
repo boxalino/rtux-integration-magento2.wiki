@@ -30,6 +30,7 @@ The dependencies have to be added to your project (based on the tags/branchs dec
 6. Set plugin configurations (for framework and exporter)
     * set the exporter configuration per websites 
     * disable the plugins (framework and exporter) where it is not in use. 
+    * more information available on [Configurations wiki](https://github.com/boxalino/rtux-magento2/wiki/Configurations)
 
 7. Run the exporter to kick-off the data index 
     * `php bin/magento indexer:reindex boxalino_exporter`
