@@ -18,6 +18,18 @@ The proposed strategy is as follows:
 2. Keep the autocomplete elements rendering design in a [**template**](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/templates/api/autocomplete/template.phtml). This will allow the designers to edit the design without altering the JavaScript/autocomplete logic.
 3. Use the Boxalino Layout Blocks & Narrative to define what template ID to be used for each element type (textual suggestion, product, blog, filters, etc)
 
+### Prerequisites
+**Set the return fields for autocomplete (if missing)**
+Autocomplete acts as a "search" sub-request so it does not have a widget of it`s own in Boxalino Intelligence Admin.
+By default, only the product ID will be part of the response. 
+In order to change that, you have to add an optimization strategy to the *search* widget.
+
+    1. Open the "search" widget in Boxalino Intelligence Admin
+    2. Add the use-case: "Add return fields (simple)"
+    3. Write the fields required for the autocomplete response.
+    4. Save & test, save and then publish
+Optionally, you can just import the provided JSON for _optimization strategy_ in the search widget.
+
 ## Steps
 In order to enable Boxalino JS autocomplete requests, the following steps must be followed:
 
@@ -397,3 +409,6 @@ In order to receive a response, the narrative has to be present in Boxalino Inte
     "isSelected": true
   }
 ]`
+
+## Optimization strategy (add return fields)
+`[ { "id": 0, "useCaseModelSource": "library", "useCaseModelId": 144, "useCaseModelVersion": 1, "useCaseModelSubVersion": 1, "name": "Add Return Fields (simple)", "order": "0", "orGroup": null, "fromIndex": -1, "toIndex": -1, "maxWeight": null, "variant": "", "scope": "local", "overwriteLevel": 1, "overwriteLabel": [ null ], "globalTargetTags": [ null ], "active": true, "parameters": [ { "name": "fields", "value": { "format": "StringParameterValues", "values": "title,discountedPrice,products_seo_url,products_image,products_group_id" }, "scope": "global" } ], "segmentationIds": null, "segmentationUniqueKeys": [], "CPOInitiativeId": null, "notes": null, "options": { "status": null, "includeWidgets": null, "excludeWidgets": null, "allWidgets": null, "conditionalSegments": null, "conditionalProductSelections": null, "ordering": null, "parameters": [ { "name": "system", "values": [ "false" ] } ], "allLinkedAccounts": null, "accounts": null }, "icons": { "strategy": { "value": "cpo_sales.png", "tooltip": "SALES OPTIMIZATION" }, "level": { "value": "L1", "tooltip": "LEVEL 1 - ONLINE CONVERSIONS" }, "initiative": { "value": "fa-folder", "tooltip": "RELEVANT SOFT-CRITERIA" }, "character": { "value": "fa-sort-amount-asc", "tooltip": "RANKER: Promote products based on a numeric attribute value (e.g: boost the products based on sales count)" }, "mode": { "label": "UP", "value": "up-color", "tooltip": "USE-CASE PARAMETRIZATION: Defined values and attributes of Use Cases configuring the desired business rules" } }, "sections": [ { "id": "main", "label": "Values", "active": true } ], "status": true, "isSelected": true } ]`
