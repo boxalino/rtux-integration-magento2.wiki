@@ -20,6 +20,7 @@ The proposed strategy is as follows:
 
 ### Prerequisites
 **Set the return fields for autocomplete (if missing)**
+
 Autocomplete acts as a "**search**" sub-request so it does not have a widget of it`s own in Boxalino Intelligence Admin.
 By default, _only the product ID_ will be part of the response. 
 In order to change that, you can add an optimization strategy to the *search* widget.
