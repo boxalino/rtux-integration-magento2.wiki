@@ -3,7 +3,7 @@
 When your own integration repository has been created, please share the **namespace** in order for your Boxalino contact to load the Layout Blocks and set the default narrative layouts in the account. Reach out on Slack whenever this is done.
 
 ### Prerequisites
-The dependencies have to be added to your project (based on the tags/branchs` declared dependencies):
+The dependencies have to be added to your project (based on the tags/branchs' declared dependencies):
 
     * `composer require boxalino/rtux-magento2` (add version if restricted)
     * `composer require boxalino/exporter-magento` (add version if restricted)
