@@ -4,6 +4,7 @@ When your own integration repository has been created, please share the **namesp
 
 ### Prerequisites
 The dependencies have to be added to your project (based on the tags/branchs` declared dependencies):
+
     * `composer require boxalino/rtux-magento2` (add version if restricted)
     * `composer require boxalino/exporter-magento` (add version if restricted)
     * `php bin/magento module:enable Boxalino_RealTimeUserExperience Boxalino_Exporter`
