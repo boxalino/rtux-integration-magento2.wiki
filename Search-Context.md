@@ -69,7 +69,7 @@ In order to replace the content of "search.result", the template is being update
 
 > **In Intelligence Admin check the "Force Include" option on the facet. This will send it as part of the API response.**
 
-***
+
 ## Layout Blocks JSON
 
 `[
