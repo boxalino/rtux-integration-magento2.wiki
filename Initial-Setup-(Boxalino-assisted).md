@@ -5,14 +5,14 @@ When your own integration repository has been created, please share the **namesp
 ### Prerequisites
 The dependencies have to be added to your project (based on the tags/branchs declared dependencies):
 
-* `composer require boxalino/rtux-magento2` (add version if restricted)
-* `composer require boxalino/exporter-magento` (add version if restricted)
+* `composer require boxalino/rtux-magento2` (add version if restricted environment)
+* `composer require boxalino/exporter-magento` (add version if restricted environment)
 * `php bin/magento module:enable Boxalino_RealTimeUserExperience Boxalino_Exporter`
 
 ### Setup
 1. Copy (not clone) [the integration repository](https://github.com/boxalino/rtux-integration-magento2/) in **your own private repository/project codebase**
 
-**The full integration codebase must be copied ONLY if a full-feature test is desired. Otherwise, create a simple Magento2 repository and follow the integration order per your project features requirement.**
+**The full integration codebase must be copied ONLY if a full-feature test is desired. Otherwise, use the [tag 1.0.0.1](https://github.com/boxalino/rtux-integration-magento2/tree/1.0.0.1) as base.**
 
 2. Change the namespace by:
     * update your project`s the composer.json dependencies and psr-4 declaration as seen on [composer.json](https://github.com/boxalino/rtux-integration-magento2/blob/master/composer.json)
