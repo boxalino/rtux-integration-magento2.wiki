@@ -7,6 +7,8 @@ The Boxalino widget is **navigation** and other properties are inherited from th
 >
 > _Before you start, the layout blocks & narrative layout must be defined in Boxalino Intelligence admin._
 >
+>  **The Layout Blocks JSON & Narratives JSON from this page can be used as base.**
+>
 > _If there is no narrative assigned to the choice/widget requested, the response will be empty._
 
 ## Integration description
