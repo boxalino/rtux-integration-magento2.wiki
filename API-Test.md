@@ -12,4 +12,4 @@ something like:
 ### JSON
 The API request is a JSON structure, as declared in [Official Narrative API - Technical Reference](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8749643/Narrative+API+-+Technical+Reference)
 
-When the environment has the [**Test mode** enabled](https://github.com/boxalino/rtux-magento2/wiki/Configurations) the API request is logged and can be checked directly on the server.
+When the environment has the [**Test mode** enabled](https://github.com/boxalino/rtux-magento2/wiki/Configurations) the API request is logged in the Magento2 server logs (info).
