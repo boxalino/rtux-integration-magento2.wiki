@@ -65,6 +65,10 @@ In order to replace the content of "search.result", the template is being update
 
 ### 5. (Optional) Follow the [top facets](https://github.com/boxalino/rtux-integration-magento2/wiki/Facets:-top) integration
 
+### 6. Create facets (or [load in the Intelligence Admin](https://github.com/boxalino/rtux-integration-magento2/wiki/JSON-Guidelines-(Complete)#merchandising--facets)); 
+
+> **In Intelligence Admin check the "Force Include" option on the facet. This will send it as part of the API response.**
+
 ***
 ## Layout Blocks JSON
 
