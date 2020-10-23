@@ -6,7 +6,7 @@ The request has the following requirements:
 * 'POST' request
 * 'Content-Type' => 'application/json'
 
-something like: 
+similar to: 
 **POST   https://[SUB-DOMAIN].bx-cloud.com/narrative/[ACCOUNT]/api/1?profileId=[PROFILE_ID]**
 
 ### JSON
