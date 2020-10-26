@@ -44,9 +44,9 @@ This strategy implies to create **virtual types** for every recommendation type 
 To keep things simple, [an extension of default Magento2 View](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product.php) block is used as a parent in order to have access to default functions.
 As always, [the required context definition properties](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php#L116) must be set: widget, hit count and *product item id*.
 
-Because the default template is being used, it means that the [**getItems(), getItemCollection(), getAllItems()**](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/View.php#L154) functions must be available.
+Because the default template is being used, it means that the [**getItems(), getItemCollection(), getAllItems()**](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product.php#L154) functions must be available.
 
-In case there are more widget requests within the Narrative Layout definition - the collection is accessed depending on the ["recommendation" type](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/View.php#L257) (same as it is used in the template)
+In case there are more widget requests within the Narrative Layout definition - the collection is accessed depending on the ["recommendation" type](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product.php#L257) (same as it is used in the template)
 
 ### 3.B [Declare the virtual types & update the preferences](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/di.xml#L23)
 
