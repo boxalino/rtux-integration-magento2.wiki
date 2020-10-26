@@ -5,7 +5,7 @@ The Boxalino widget is **search**. The rest of the properties are inherited from
 
 > _The content of the response depends 100% on your design and layout blocks desired._
 >
-> _Before making an API request, the layout blocks & narrative layout must be defined in Boxalino Intelligence admin._
+> _Before a feature test, the layout blocks & narrative layout must be defined in Boxalino Intelligence admin._
 >
 >  **The Layout Blocks JSON & Narratives JSON from this page can be used as base.**
 >
