@@ -5,7 +5,7 @@ The Boxalino widget is **navigation** and other properties are inherited from th
 
 > _The content of the response depends 100% on your design and layout blocks desired._
 >
-> _Before you start, the layout blocks & narrative layout must be defined in Boxalino Intelligence admin._
+> _Before testing the Navigation feature on the web, the layout blocks & narrative layout must be defined in Boxalino Intelligence admin._
 >
 >  **The Layout Blocks JSON & Narratives JSON from this page can be used as base.**
 >
