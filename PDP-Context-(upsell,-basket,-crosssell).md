@@ -41,7 +41,7 @@ Because the default template is being used, it means that the [**$_itemCollectio
 ### 2.B Strategy B: [Create the View block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/View.php) 
 This strategy implies to create **virtual types** for every recommendation type to be enabled on your layout (for the product view context).
 
-To keep things simple, [an extension of default Magento2 View](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/View.php) block is used as a parent in order to have access to default functions.
+To keep things simple, [an extension of default Magento2 View](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product.php) block is used as a parent in order to have access to default functions.
 As always, [the required context definition properties](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php#L116) must be set: widget, hit count and *product item id*.
 
 Because the default template is being used, it means that the [**getItems(), getItemCollection(), getAllItems()**](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/View.php#L154) functions must be available.
