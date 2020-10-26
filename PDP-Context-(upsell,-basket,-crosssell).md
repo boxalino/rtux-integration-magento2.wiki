@@ -5,7 +5,7 @@ The content of the response depends 100% on your design and layout blocks desire
 
 > _The content of the response depends 100% on your design and layout blocks desired._
 >
-> _Before you start, the layout blocks & narrative layout must be defined in Boxalino Intelligence admin._
+> _Before testing the feature, the layout blocks & narrative layout must be defined in Boxalino Intelligence admin._
 >
 > _If there is no narrative assigned to the choice/widget requested, the response will be empty._
 
