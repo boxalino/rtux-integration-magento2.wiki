@@ -8,7 +8,6 @@ The dependencies have to be added to your project (based on the tags/branchs dec
 * `composer require boxalino/rtux-magento2` (add version if restricted environment)
 * `composer require boxalino/exporter-magento` (add version if restricted environment)
 * `php bin/magento module:enable Boxalino_RealTimeUserExperience Boxalino_Exporter`
-*  Configure the plugins (exporter & framework) with the provided credentials. [More Info](https://github.com/boxalino/rtux-magento2/wiki/Configurations)
 
 ### Setup
 1. Copy (not clone) [the integration repository](https://github.com/boxalino/rtux-integration-magento2/) in **your own private repository/project codebase**
