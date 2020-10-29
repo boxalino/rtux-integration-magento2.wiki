@@ -13,7 +13,7 @@ As an integrator, there are 2 ways of creating layout block:
 1. The **green button "+ Add"** on top-left 
 2. The **grey button "Import"** on bottom-left. The imported content must be **JSON**.
 
-For any integration use-case, [sample JSON elements are provided](https://github.com/boxalino/rtux-integration-magento2/wiki/JSON-Guidelines-(Complete)#marketing--layout-block) which can be imported once the namespace for templates/blocks/models has been updated.
+For any integration use-case, [sample JSON elements are provided](https://github.com/boxalino/rtux-integration-magento2/wiki/JSON-Guidelines-(Complete)#marketing--layout-block) which can be imported once **the namespace for templates/blocks/models has been updated**.
 
 > Once new layout blocks are added, check the ["Deploy"](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin#deploy) steps.
 
