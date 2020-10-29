@@ -31,6 +31,8 @@ The filters list can be changed by rewriting the _addFilters(RequestInterface $r
 
 _FYI: the **ItemRequestDefinitionInterface** must be defined on the context due to the nature of the context: product-based._
 
+**Please follow either strategy A,B or C presented bellow.**
+
 ### **2.A Strategy A**: [Create the Related block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php) 
 To keep things simple, the default Magento2 Related block is used as a parent in order to also ensure a safe fallback strategy.
 As always, [the required context definition properties](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php#L116) must be set: widget, hit count and *product item id*.
