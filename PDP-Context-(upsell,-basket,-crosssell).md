@@ -33,6 +33,7 @@ _FYI: the **ItemRequestDefinitionInterface** must be defined on the context due 
 
 **Please follow either strategy A,B or C presented bellow.**
 
+## Strategy A
 ### **2.A Strategy A**: [Create the Related block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php) 
 To keep things simple, the default Magento2 Related block is used as a parent in order to also ensure a safe fallback strategy.
 As always, [the required context definition properties](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php#L116) must be set: widget, hit count and *product item id*.
@@ -41,6 +42,7 @@ Because the default template is being used, it means that the [**$_itemCollectio
 
 ### 3.A [Update the DI](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L5)
 
+## Strategy B
 ### **2.B Strategy B**: [Create the View block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/View.php) 
 This strategy implies to create **virtual types** for every recommendation type to be enabled on your layout (for the product view context).
 
@@ -53,6 +55,7 @@ In case there are more widget requests within the Narrative Layout definition - 
 
 ### 3.B [Declare the virtual types & update the preferences](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/di.xml#L23)
 
+## Strategy C
 
 ### **2.C Strategy C**: [Create the Crosssell block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Crosssell.php) 
 This strategy is different from the 2 above due to the fact that a list of **sub-products** is being set to the request.
