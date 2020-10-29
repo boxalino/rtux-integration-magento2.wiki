@@ -11,7 +11,7 @@ The content of the response depends 100% on your design and layout blocks desire
 
 ## Integration description
 
-_The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic. Following this integration, a related products collection will be displayed on any product page based on the IDs provided by Boxalino. Magento2 already has the **Related** block which is used generically for the related products. The template requires a property "type" which must be configured in the Narrative Layout by using values from your template. Strategy #2A will have a fallback to M2 blocks. Strategy #2B is using **virtual types**._
+_The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic. Following this integration, a related products collection will be displayed on any product page based on the IDs provided by Boxalino. Magento2 already has the **Related** block which is used generically for the related products. The template requires a property "type" which must be configured in the Narrative Layout by using values from your template. Strategy #2A will have a fallback to M2 blocks: will extend from Magento2 base blocks and declare new preferences for them. Strategy #2B is using **virtual types**. Strategy #2C is for a basket context.._
 
 **More documentation on the provided elements is available in the [framework wiki](https://github.com/boxalino/rtux-magento2/wiki).**
 
@@ -21,16 +21,17 @@ _The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic. 
 In order to show Boxalino product-related recommendations, the following steps are needed:
 
 ### 1. Implement the Boxalino RTUX API ContextInterface
-In the most basic integration (ex: [when extending from the provided base ContextAbstract](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/Context/ItemContext.php) ) - only 3 functions are left to be implemented in order to set:
+In the most basic integration (ex: [when extending from the provided base ContextAbstract](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/Context/ItemContext.php) ) - only 4 functions are left to be implemented in order to set:
 - the products visibility (as filter values)
 - the products category (as filter - depends on the context)
 - the return fields (which can be set via layout XML as well)
+- the group by - must be set to **id** 
 
 The filters list can be changed by rewriting the _addFilters(RequestInterface $request)_ function.
 
 _FYI: the **ItemRequestDefinitionInterface** must be defined on the context due to the nature of the context: product-based._
 
-### 2.A Strategy A: [Create the Related block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php) 
+### **2.A Strategy A**: [Create the Related block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php) 
 To keep things simple, the default Magento2 Related block is used as a parent in order to also ensure a safe fallback strategy.
 As always, [the required context definition properties](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php#L116) must be set: widget, hit count and *product item id*.
 
@@ -38,7 +39,7 @@ Because the default template is being used, it means that the [**$_itemCollectio
 
 ### 3.A [Update the DI](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L5)
 
-### 2.B Strategy B: [Create the View block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/View.php) 
+### **2.B Strategy B**: [Create the View block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/View.php) 
 This strategy implies to create **virtual types** for every recommendation type to be enabled on your layout (for the product view context).
 
 To keep things simple, [an extension of default Magento2 View](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product.php) block is used as a parent in order to have access to default functions.
@@ -50,6 +51,20 @@ In case there are more widget requests within the Narrative Layout definition - 
 
 ### 3.B [Declare the virtual types & update the preferences](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/di.xml#L23)
 
+
+### **2.C Strategy C**: [Create the Crosssell block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Crosssell.php) 
+This strategy is different from the 2 above due to the fact that a list of **sub-products** is being set to the request.
+
+It is extended the default Magento2 Cart Crosssell block in order to have access to default functions.
+As always, [the required context definition properties](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Crosssell.php#L116) must be set: widget, hit count and *product item id*.
+
+Because the default template is being used, it means that the [**getItems()**](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Crosssell.php#L133) functions must be available.
+
+In case there are more widget requests within the Narrative Layout definition - the collection is accessed depending on the ["recommendation" type](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Crosssell.php#L147) (same as it is used in the template)
+
+### 3.C [Declare DI](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L7)
+
+
 ***
 #  Extending the PDP narrative
 With the use of the "accessor" property on the Layout Block, it is possible to request content from multiple widgets/choices.
@@ -58,11 +73,7 @@ It is simply required to:
  1. replicate the title+product listing duo in your narrative structure
  2. set the proper "accessor"
 
-Based on the JSON Narrative Layout provided above, the Upsell block can be integrated by:
- 1. Duplicate the [Related](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php) block sample
- 2. Update the base class to Magento\Catalog\Block\Product\ProductList\Upsell.
- 3. Update the DI.
-No other changes required.
+Based on the JSON Narrative Layout provided bellow, the Upsell block can be integrated by following **strategy A** or **strategy B**.
 
 ## How is this possible?
 
@@ -77,8 +88,10 @@ The block will know to access the right collection for the widget/context by [ch
 Integration::api/catalog/product/list/item.phtml"]},{"name":"bx-hit","values":["accessor"]},{"name":"content-resource","values":["c-r=t"]},{"name":"name","values":["rtux_api_product_item"]},{"name":"type","values":["Boxalino\\RealTimeUserExperience\\Block\\Catalog\\Product\\ProductList\\Item\\Block"]}],"subRenderings":[],"route":"visual-elements","reqParams":null,"$fromServer":true,"parentResource":null,"restangularCollection":false,"isSelected":true},{"id":921,"uniqueKey":"pdp_recommendation_ids","parametersJsonScheme":"{\n  \"title\": \"Product List\",\n  \"type\": \"object\",\n  \"properties\": {\n     \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    },\n \"type\": {\n      \"type\": \"string\",\n      \"description\": \"Recommendation block type (related, upsell, etc)\"\n    }\n  }\n}","format":null,"widgets":[],"parameters":[{"name":"bx-hits","values":["accessor"]},{"name":"model","values":["Boxalino\\RealTimeUserExperience\\Model\\Response\\Content\\ApiEntityCollection"]},{"name":"content-resource","values":["c-r=t"]},{"name":"name","values":["rtux_api_pdp_ids"]}],"subRenderings":[],"route":"visual-elements","reqParams":null,"$fromServer":true,"parentResource":null,"restangularCollection":false,"isSelected":true}]`
 
 ***
-## Narrative Layout JSON
+## Narrative Layout JSON (for similar/related)
 
 `[{"id":820,"status":null,"uniqueKey":"pdp","aliases":null,"widgets":["related"],"allWidgets":null,"parametersJsonScheme":null,"seoContent":{"title":[{"language":"de","value":""}],"metaTags":[],"h1":[{"language":"de","value":""}],"others":[{"name":"breadcrumbs","value":[{"language":"de","value":""}]}]},"contexts":[],"layoutModels":null,"acts":[{"parameters":[null],"chapter":{"format":"CPOActChapter","contexts":[],"subActs":[],"journeyStepUniqueKeys":null,"callToActions":null,"renderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[{"visualElementModelUniqueKey":"pdp_recommendation_ids","label":"Related","parameters":[{"name":"accessor","values":[""],"value":""},{"name":"type","values":["related"],"value":"related"}],"visualElement":null,"subRenderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[{"visualElementModelUniqueKey":"product","label":null,"parameters":[{"name":"accessor","values":[""],"value":""}],"visualElement":null,"subRenderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[],"parameters":null}}],"startVal":{"accessor":""}}],"parameters":null}}],"startVal":{"accessor":"","type":"related"},"hiddenParams":{}},{"visualElementModelUniqueKey":"pdp_recommendation_ids","label":"Similar","parameters":[{"name":"accessor","values":["similar"],"value":"similar"},{"name":"type","values":["upsell"],"value":"upsell"}],"visualElement":null,"subRenderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[],"parameters":null}}],"startVal":{"accessor":"similar","type":"upsell"},"hiddenParams":{}}],"parameters":null}}],"parameters":null}}],"parameters":[],"route":"narratives","reqParams":null,"$fromServer":false,"parentResource":null,"restangularCollection":false,"isSelected":true}]`
 
-
+***
+## Narrative Layout JSON (for basket)
+`[{"id":1014,"status":null,"uniqueKey":"basket","aliases":null,"widgets":["basket"],"allWidgets":null,"parametersJsonScheme":null,"seoContent":{"title":[{"language":"de","value":""}],"metaTags":[],"h1":[{"language":"de","value":""}],"others":[{"name":"breadcrumbs","value":[{"language":"de","value":""}]}]},"contexts":[],"layoutModels":null,"acts":[{"parameters":[null],"chapter":{"format":"CPOActChapter","contexts":[],"subActs":[],"journeyStepUniqueKeys":null,"callToActions":null,"renderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[{"visualElementModelUniqueKey":"pdp_recommendation_ids","label":"Basket - Crosssell","parameters":[{"name":"accessor","values":[""]},{"name":"type","values":["crosssell"]}],"visualElement":null,"subRenderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[{"visualElementModelUniqueKey":"product","label":null,"parameters":[{"name":"accessor","values":[""]}],"visualElement":null,"subRenderings":[{"parameters":[null],"rendering":{"contexts":[],"layoutModels":[],"visualElements":[],"parameters":null}}]}],"parameters":null}}]}],"parameters":null}}],"parameters":null}}],"parameters":[],"route":"narratives","reqParams":null,"$fromServer":true,"parentResource":null,"restangularCollection":false,"isSelected":true}]`
