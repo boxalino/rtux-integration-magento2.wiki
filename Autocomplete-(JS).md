@@ -75,7 +75,7 @@ In order to receive a response, the narrative has to be present in Boxalino Inte
   {
     "id": 970,
     "uniqueKey": "autocomplete_suggestion_list",
-    "parametersJsonScheme": "{\n  \"title\": \"Autocomplete Text List\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"ac-queries accessor (typically leave empty)\"\n    }\n  }\n}",
+    "parametersJsonScheme": "{\n \"title\": \"Autocomplete Text List\",\n \"type\": \"object\",\n \"properties\": {\n \"accessor\": {\n \"type\": \"string\",\n \"description\": \"ac-queries accessor (typically leave empty)\"\n }\n }\n}",
     "format": null,
     "widgets": [],
     "parameters": [
@@ -115,7 +115,7 @@ In order to receive a response, the narrative has to be present in Boxalino Inte
   {
     "id": 974,
     "uniqueKey": "autocomplete_suggestion",
-    "parametersJsonScheme": "{\n  \"title\": \"Autocomplete Suggestion\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"autocomplete accessor (typically leave empty)\"\n    }\n  }\n}",
+    "parametersJsonScheme": "{\n \"title\": \"Autocomplete Suggestion\",\n \"type\": \"object\",\n \"properties\": {\n \"accessor\": {\n \"type\": \"string\",\n \"description\": \"autocomplete accessor (typically leave empty)\"\n }\n }\n}",
     "format": null,
     "widgets": [],
     "parameters": [
@@ -149,7 +149,7 @@ In order to receive a response, the narrative has to be present in Boxalino Inte
   {
     "id": 998,
     "uniqueKey": "autocomplete_hit_list",
-    "parametersJsonScheme": "{\n  \"title\": \"Hits List\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"label in English\"\n        }\n      }\n    },\n \"content\": {\n      \"type\": \"string\",\n      \"description\": \"hits content (blog, product, etc)\"\n    },\n \"template\": {\n      \"type\": \"string\",\n      \"description\": \"hits template (JS id as configured)\"\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "parametersJsonScheme": "{\n \"title\": \"Hits List\",\n \"type\": \"object\",\n \"properties\": {\n \"title\": {\n \"type\": \"object\",\n \"title\": \"Label\",\n \"properties\": {\n \"de\": {\n \"type\": \"string\",\n \"description\": \"label in German\"\n },\n {\n \"fr\": {\n \"type\": \"string\",\n \"description\": \"label in French\"\n },\n {\n \"it\": {\n \"type\": \"string\",\n \"description\": \"label in Italian\"\n },\n \"en\": {\n \"type\": \"string\",\n \"description\": \"label in English\"\n }\n }\n },\n \"content\": {\n \"type\": \"string\",\n \"description\": \"hits content (blog, product, etc)\"\n },\n \"template\": {\n \"type\": \"string\",\n \"description\": \"hits template (JS id as configured)\"\n },\n \"accessor\": {\n \"type\": \"string\",\n \"description\": \"hits accessor (typically leave empty)\"\n }\n }\n}",
     "format": null,
     "widgets": [],
     "parameters": [
@@ -177,7 +177,7 @@ In order to receive a response, the narrative has to be present in Boxalino Inte
   {
     "id": 999,
     "uniqueKey": "autocomplete_hit",
-    "parametersJsonScheme": "{\n  \"title\": \"Autocomplete Product\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "parametersJsonScheme": "{\n \"title\": \"Autocomplete Product\",\n \"type\": \"object\",\n \"properties\": {\n \"accessor\": {\n \"type\": \"string\",\n \"description\": \"hits accessor (typically leave empty)\"\n }\n }\n}",
     "format": null,
     "widgets": [],
     "parameters": [
