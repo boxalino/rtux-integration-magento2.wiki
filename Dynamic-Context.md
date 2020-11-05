@@ -36,6 +36,7 @@ Before the (code) integration, please make sure:
 2. the layout has been divided/isolated into Layout Blocks (check the [Integration Guide](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716634/Integration+Guide+with+default+Narratives#Boxalino-Narrative-API---key-concept%3A-LAYOUT)
 3. the layout blocks are created in Boxalino Intelligence Admin with the required JSON schema for the use-case
 4. the narrative layout is built and linked to a TPO (main request)
+5. **define static content in the narrative layout (for campaigns, banners, titles, names, etc).** the migration to a dynamic-context is done once the layout narrative is final and the integration works with static content.
 
 ## Steps
 _Steps 1-2 are generic (but custom) for an API integration. Steps 3-6 are Magento default._
