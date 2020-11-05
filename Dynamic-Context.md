@@ -1,4 +1,5 @@
-**[dependency: tag > 1.3.0 ]**
+**[dependency: tag >= 1.3.0 ](https://github.com/boxalino/rtux-integration-magento2/tree/1.3.0)**
+
 **Before you continue, make sure the [required integration steps](https://github.com/boxalino/rtux-integration-magento2/wiki#before-you-start) have been completed.**
 
 > _The content of the response depends 100% on your design and layout blocks desired._
@@ -8,3 +9,61 @@
 >  **The Layout Blocks JSON & Narratives JSON from this page can be used as base.**
 >
 > _If there is no narrative assigned to the choice/widget requested, the response will be empty._
+
+## Integration Description
+The dynamic context is about generating dynamic routes with dynamic content. For example:
+* brand pages: /brand/_brand-name_, where _brand-name_ value is sent as a request context parameter used for content-mapping (filter) at the TPO level
+* landing pages: /campaign/_campaign-name_, where _campaign-name_ value is mapped to an existing Boxalino campaign that defines the product rules and to a narrative to represent the layout
+
+### The Dynamic Context Strategy
+This strategy implies:
+1. adding a custom route
+2. creating a controller (which will also set the SEO properties for the page)
+3. adding a layout.xml (2columns-left, 1column, etc)
+
+## Layout Elements
+Boxalino Narrative API returns dynamic layout content to be displayed in your e-shop. This means that you will receive directly the layout which should be implemented for the specific situation you are in.
+The narrative layout must include all the Layout Blocks required for the view. More TPOs can be combined with the use of "accessor":
+* title of the page
+* product sliders (ex: popular items from a different TPO)
+* campaign sliders (ex: active campaigns from a different TPO)
+* product listing & facets
+* sub-content (ex: links to other pages, from facets or other properties)
+
+## Prerequisites
+Before the (code) integration, please make sure:
+1. the layout requirements are provided
+2. the layout has been divided/isolated into Layout Blocks (check the [Integration Guide](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716634/Integration+Guide+with+default+Narratives#Boxalino-Narrative-API---key-concept%3A-LAYOUT)
+3. the layout blocks are created in Boxalino Intelligence Admin with the required JSON schema for the use-case
+4. the narrative layout is built and linked to a TPO (main request)
+
+## Steps
+_Steps 1-2 are generic (but custom) for an API integration. Steps 3-6 are Magento default._
+
+1. Create the [DynamicContext](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/Context/DynamicContext.php) model
+In this samples, the base filters (category, visibility, status) have been removed. This is only to be done if the filters are defined in the TPO or your context indeed requires no product filters.
+
+2. Create the [Dynamic](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Dynamic.php) API block
+Similar to a CMS integration, the block will read the properties from the layout.xml and set them to the ApiContext.
+Further, the ApiLoader will make the API call and **load** the content in an ApiResponsePage element.
+
+**The DynamicContext & Dynamic block can be used for more than one layout/narrative because the properties are set in the layout**
+
+3. Declare the [route for the integration repository](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/routes.xml)
+This property is required in order to manage the breadcrumbs and to match the route.
+
+4. [Define](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/di.xml#L31) and [create the custom route](https://github.com/boxalino/rtux-integration-magento2/blob/master/Controller/Dynamic.php)
+In this sample, the router matches a request path like <store-url>/campaign/<campaign-parameter-value>
+An [AbstractRouter](https://github.com/boxalino/rtux-magento2/blob/master/Controller/AbstractRouter.php) is provided in the rtux-magento2 library which can be used as base.
+
+**Integration aspects (custom)**
+* the request context parameters (used for content-mapping to make the narrative dynamic) (ex: brand name, camapaign name, facet values, etc)
+
+5. Create the [controller](https://github.com/boxalino/rtux-integration-magento2/blob/master/Controller/Narrative/Dynamic.php) 
+The controller will also handle the SEO properties on the page (title, keywords, description, breadcrumbs)
+**The SEO content is set in the Narrative view >> SEO Content tab; the Page Title is set in the General tab**
+
+6. Create the [<route>_<controller>_<action>.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/layout/rtux_narrative_dynamic.xml)
+This is a Magento2 definition. For this sample, there is a 2columns-left layout used, with content in left, top and main.
+Please make sure the **arguments for the Dynamic context are valid (return fields, widget, etc)**
+
