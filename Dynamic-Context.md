@@ -1,5 +1,5 @@
 **[dependency: tag >= 1.3.0 ](https://github.com/boxalino/rtux-integration-magento2/tree/1.3.0)**
-** check the [composer.json](https://github.com/boxalino/rtux-integration-magento2/blob/1.3.0/composer.json) requirements for the versions used**
+**check the [composer.json](https://github.com/boxalino/rtux-integration-magento2/blob/1.3.0/composer.json) requirements for the versions used**
 
 **Before you continue, make sure the [required integration steps](https://github.com/boxalino/rtux-integration-magento2/wiki#before-you-start) have been completed.**
 
