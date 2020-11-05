@@ -229,12 +229,36 @@ In order to receive a response, the narrative has to be present in Boxalino Inte
         {
           "language": "de",
           "value": ""
+        },
+        {
+          "language": "fr",
+          "value": ""
+        },
+        {
+          "language": "it",
+          "value": ""
+        },
+        {
+          "language": "en",
+          "value": ""
         }
       ],
       "metaTags": [],
       "h1": [
         {
           "language": "de",
+          "value": ""
+        },
+        {
+          "language": "fr",
+          "value": ""
+        },
+        {
+          "language": "it",
+          "value": ""
+        },
+        {
+          "language": "en",
           "value": ""
         }
       ],
@@ -244,6 +268,18 @@ In order to receive a response, the narrative has to be present in Boxalino Inte
           "value": [
             {
               "language": "de",
+              "value": ""
+            },
+            {
+              "language": "fr",
+              "value": ""
+            },
+            {
+              "language": "it",
+              "value": ""
+            },
+            {
+              "language": "en",
               "value": ""
             }
           ]
@@ -332,7 +368,7 @@ In order to receive a response, the narrative has to be present in Boxalino Inte
                       {
                         "name": "title",
                         "values": [
-                          "{\"de\":\"Produkte\",\"en\":\"Products\"}"
+                          "{\"de\":\"Produkte\",\"fr\":\"Produits\",\"it\":\"Prodotti\",\"en\":\"Products\"}"
                         ]
                       },
                       {
