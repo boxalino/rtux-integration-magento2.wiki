@@ -15,7 +15,7 @@ _The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic. 
 
 **More documentation on the provided elements is available in the [framework wiki](https://github.com/boxalino/rtux-magento2/wiki).**
 
-*For the guidelines bellow, no Magento2 template update is needed*
+*For the guidelines bellow, the default Magento2 template is used: Magento_Catalog::product/list/items.phtml. You have to update the template to include the required [API JS tracker HTML mark-ups](https://github.com/boxalino/rtux-integration-magento2/wiki/Tracker#template-requirements)*
 
 ## Steps
 In order to show Boxalino product-related recommendations, the following steps are needed:
