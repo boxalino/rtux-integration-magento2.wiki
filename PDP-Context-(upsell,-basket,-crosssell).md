@@ -21,7 +21,7 @@ _The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic. 
 In order to show Boxalino product-related recommendations, the following steps are needed:
 
 ### 1. Implement the Boxalino RTUX API ContextInterface
-On this step the [ItemContext.php](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/Context/ItemContext.php) is created.
+> On this step the [ItemContext.php](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/Context/ItemContext.php) is created.
 
 In the most basic integration (ex: [when extending from the provided base ContextAbstract](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/Context/ItemContext.php) ) - only 4 functions are left to be implemented in order to set:
 - the products visibility (as filter values)
@@ -36,8 +36,8 @@ _FYI: the **ItemRequestDefinitionInterface** must be defined on the context due 
 **Please follow either strategy A,B or C presented bellow.**
 
 ## Strategy A
-For this strategy the base Magento2 recommendations blocks are extended and updated.
-(ex: Related, Crosssell, Upsell, etc)
+> For this strategy the base Magento2 recommendations blocks are extended, updated and declared as preferences.
+> (ex: Related, Crosssell, Upsell, etc)
 
 ### **2.A Strategy A**: [Create the Related block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php) 
 To keep things simple, the default Magento2 Related block is used as a parent in order to also ensure a safe fallback strategy.
@@ -48,9 +48,9 @@ Because the default template is being used, it means that the [**$_itemCollectio
 ### 3.A [Update the DI](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L5)
 
 ## Strategy B
-For this strategy you will create 2 blocks:
-1. [Product.php](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product.php) - a base
-2. [View.php](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/View.php) - used as virtual type for any PDP-view recommendation block that is required in the layout.
+> For this strategy 2 blocks are created:
+> 1. [Product.php](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product.php) - a base
+> 2. [View.php](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/View.php) - used as virtual type for any PDP-view recommendation block that is required in the layout.
 
 ### **2.B Strategy B**: [Create the View block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/View.php) 
 This strategy implies to create **virtual types** for every recommendation type to be enabled on your layout (for the product view context).
@@ -65,7 +65,7 @@ In case there are more widget requests within the Narrative Layout definition - 
 ### 3.B [Declare the virtual types & update the preferences](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/di.xml#L23)
 
 ## Strategy C
-This strategy is for the **basket** recommendations. In the [Crossell.php](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Crosssell.php) the other products in basket are declared as context items as well.
+> This strategy is for the **basket** recommendations. In the [Crossell.php](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Crosssell.php) the other products in basket are declared as context items as well.
 
 ### **2.C Strategy C**: [Create the Crosssell block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Crosssell.php) 
 This strategy is different from the 2 above due to the fact that a list of **sub-products** is being set to the request.
