@@ -1,4 +1,6 @@
-If you want to use this repository as is, the following elements can be imported in your Boxalino Intelligence Administration view.
+If you want to use this repository as is (**for testing purposes only**), the following elements can be imported in your Boxalino Intelligence Administration view. 
+
+> On a client project - update the namespace **BoxalinoClientProject_BoxalinoIntegration** with the project`s integration repository.
 
 **The provided JSON samples for the Narrative layout and the Layout blocks must be imported in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin)**
 
