@@ -22,7 +22,7 @@ https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API#add
 In case the deployment is happening gradual, it is required to also update the theme templates as instructed:
 https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API#Detached-item-element
 * update the add-to-cart button from the main templates (ex: **bx-basket-add** CSS class)
-* update the product items with (ex: **bx-narrative** / **bx-narrative-item** CSS classes, **data-bx-item-id** with product ID)
+* update the product items with (ex: **bx-narrative** / **bx-narrative-item** CSS classes, **data-bx-item-id** attribute)
 
 ## Integration
 
