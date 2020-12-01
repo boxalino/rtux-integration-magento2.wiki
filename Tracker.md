@@ -16,6 +16,12 @@ Samples on how the HTML mark-ups are set on the template can be seen:
 * on [listing.phtml](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/templates/api/catalog/product/listing.phtml)
 * on [item.phtml](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/templates/api/catalog/product/list/item.phtml#L28)
 
+For proper tracking of the _addToBasket_ event, the HTML mark-ups must be added.
+https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API#addToBasket-element
+
+In case the deployment is happening gradual, it is required to also update the theme templates as instructed:
+https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API#Detached-item-element
+
 ## Integration
 
 **the tracker logic is provided in the framework layer; the integration layer is used to activate or update**
