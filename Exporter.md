@@ -27,7 +27,7 @@ The export options have been designed as generic Magento 2 indexers. They can be
 The exporter can be executed with the use of the Magento cron jobs.
 
 1. Edit & save the Boxalino Exporter configurations in your Magento Store Configurations.
-2. Set the Indexer Mode per your project specification (integrator`s choice)
+2. Set the **Indexer Mode** per your project specification (integrator`s choice)
 3. Create a [crontab.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/crontab.xml) in which the crons can be defined. *Pay attention to the scheduler times*
 ```
 <group id="default">
@@ -39,11 +39,14 @@ The exporter can be executed with the use of the Magento cron jobs.
     </job>
 </group>
 ```
+
 > Add the cron job only for the indexer that uses the "Update on Save" mode (check the Index Management view in Magento2 back-end)
  
 4. If mview is enabled for the project (generally used as part of a 30min-cron), configure the schedule time to ensure that delta exports do not happen more often than every 30min.
 
-The data synchronization can also be triggered with the use of a command line:
+> The mview checks the "execute" function of the indexer.
+
+5.The data synchronization can also be triggered with the use of a command line:
 
 ```php bin/magento indexer:reindex boxalino_exporter```
 
