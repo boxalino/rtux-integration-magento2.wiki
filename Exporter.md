@@ -46,7 +46,9 @@ The exporter can be executed with the use of the Magento cron jobs.
 
 > The mview checks the "execute" function of the indexer.
 
- 5.The data synchronization can also be triggered with the use of a command line:
+### CLI
+
+The data synchronization can also be triggered with the use of a command line:
 
 ```php bin/magento indexer:reindex boxalino_exporter```
 
