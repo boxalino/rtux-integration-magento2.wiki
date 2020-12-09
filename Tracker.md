@@ -11,6 +11,7 @@ If your integration relies on the default theme files, please apply the markups 
 
 * Magento_Catalog::product/list.phtml (search, navigation)
 * Magento_Catalog::product/list/items.phtml (cross-sell/up-sell/related/etc)
+* Magento_Catalog::product/view/addtocart.phtml (product view - for add-to-basket tracking)
 
 Samples on how the HTML mark-ups are set on the template can be seen:
 * on [listing.phtml](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/templates/api/catalog/product/listing.phtml)
