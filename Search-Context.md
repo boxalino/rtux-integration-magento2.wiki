@@ -61,6 +61,13 @@ In order to replace the content of "search.result", the template is being update
 
 ### 3. [Update the DI](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L4)
 
+#### 3.1 Redirect
+In order to activate the redirect feature, the controller must be rewritten by:
+1. Creating the [Result/Index controller](https://github.com/boxalino/rtux-integration-magento2/blob/master/Controller/Result/Index.php)
+> Extend for your main catalogsearch_result_index.xml controller; if there are custom dependencies in your project - take those into account
+
+2. Declaring the prefence in [di.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L58)
+
 ### 4. Follow the [navigation facets](https://github.com/boxalino/rtux-integration-magento2/wiki/Facets:-navigation) integration
 
 ### 5. (Optional) Follow the [top facets](https://github.com/boxalino/rtux-integration-magento2/wiki/Facets:-top) integration
