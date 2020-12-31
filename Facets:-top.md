@@ -2,7 +2,10 @@
 
 Per Magento2 LayeredNavigation default layout, the facets are located in the "left" position of the view.
 For this purpose, the facets Layout Block used for navigation has configured the property **"position":"left"** .
-More on this topic in the ["Facets: Navigation" wiki](https://github.com/boxalino/rtux-integration-magento2/wiki/Facets:-navigation)
+
+More on this topic in : 
+* the ["Facets: Navigation" wiki](https://github.com/boxalino/rtux-integration-magento2/wiki/Facets:-navigation)
+* the [ApiFacet Model wiki](https://github.com/boxalino/rtux-magento2/wiki/Model:-Facet-list)
 
 **The provided JSON samples for the Narrative layout and the Layout blocks must be imported in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin)**
 
