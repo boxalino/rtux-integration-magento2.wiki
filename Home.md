@@ -17,7 +17,7 @@ This can be done by:
    * [installing the data exporter](https://github.com/boxalino/exporter-magento2)
    * setting up the configurations in the Boxalino Exporter back-end tabs
    * triggering a full export `php bin/magento indexer:reindex boxalino_exporter` 
-2. Declare the [Response Registry](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L7) (used to store the API response and access it for further blocks & layout regions)
+2. Declare the [Response Registry](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L10) (used to store the API response and access it for further blocks & layout regions)
 3. Declare the [Sorting interface](https://github.com/boxalino/rtux-integration-magento2/wiki/Sorting) 
 4. [Activate the tracker](https://github.com/boxalino/rtux-integration-magento2/wiki/Tracker)
 
