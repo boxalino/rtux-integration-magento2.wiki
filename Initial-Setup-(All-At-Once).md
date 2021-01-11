@@ -26,7 +26,9 @@ The dependencies have to be added to your project (based on the tags/branches de
     * replacing the **BoxalinoClientProject\BoxalinoIntegration** with your own project namespace
     * replacing the **BoxalinoClientProject_BoxalinoIntegration** with your own project namespace
 
-3. **Communicate your project namespace** back to Boxalino. We will load the [_elements JSON_](https://github.com/boxalino/rtux-integration-magento2/wiki/JSON-Guidelines-(Complete)) and load the default narrative layouts in your account (step 4 in the [Integration Setup](https://github.com/boxalino/rtux-integration-magento2#setup-for-localtesting-purposes))
+3. Load the [_elements JSON_](https://github.com/boxalino/rtux-integration-magento2/wiki/JSON-Guidelines-(Complete)) in Boxalino Inteligence Admin:
+  a) **Communicate your project namespace** back to Boxalino and we will load the [_elements JSON_](https://github.com/boxalino/rtux-integration-magento2/wiki/JSON-Guidelines-(Complete))
+  b) do it yourself by following the instructions from the [JSON Guidelines](https://github.com/boxalino/rtux-integration-magento2/wiki/JSON-Guidelines-(Complete)) page.
 
 4. Activate the plugins (Magento2 way)
     * your plugin activation
