@@ -14,8 +14,8 @@ If your integration relies on the default theme files, please apply the markups 
 * Magento_Catalog::product/view/addtocart.phtml (product view - for add-to-basket tracking)
 
 Samples on how the HTML mark-ups are set on the template can be seen:
-* on [listing.phtml](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/templates/api/catalog/product/listing.phtml)
-* on [item.phtml](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/templates/api/catalog/product/list/item.phtml#L28)
+* on [listing.phtml](https://github.com/boxalino/rtux-integration-magento2/blob/1.0.1/view/frontend/templates/api/catalog/product/listing.phtml)
+* on [item.phtml](https://github.com/boxalino/rtux-integration-magento2/blob/1.1.0/view/frontend/templates/api/catalog/product/list/item.phtml#L27)
 
 For proper tracking of the _addToBasket_ event, the HTML mark-ups must be added.
 https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API#addToBasket-element
