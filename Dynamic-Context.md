@@ -21,23 +21,31 @@ This strategy implies:
 1. adding a custom route
 2. creating a controller (which will also set the SEO properties for the page)
 3. adding a layout.xml (2columns-left, 1column, etc)
+4. (part of the controller) sending context parameters, based on which the content of the page is filtered
+
+**The usual the process is** :
+  * implement your narrative (layout & templates) with static narratives
+  * we dynamize the narratives for you 
+
 
 ## Layout Elements
 Boxalino Narrative API returns dynamic layout content to be displayed in your e-shop. This means that you will receive directly the layout which should be implemented for the specific situation you are in.
-The narrative layout must include all the Layout Blocks required for the view. More TPOs can be combined with the use of "accessor":
+
+The narrative layout must include all the Layout Blocks required for the view. 
+More WPOs can be combined with the use of "accessor":
 * title of the page
-* product sliders (ex: popular items from a different TPO)
-* campaign sliders (ex: active campaigns from a different TPO)
+* product sliders (ex: popular items from a different WPO)
+* campaign sliders (ex: active campaigns from a different WPO)
 * product listing & facets
 * sub-content (ex: links to other pages, from facets or other properties)
 
 ## Prerequisites
 Before the (code) integration, please make sure:
-1. the layout requirements are provided
+1. the layout requirements are provided by the client (elements, design)
 2. the layout has been divided/isolated into Layout Blocks (check the [Integration Guide](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716634/Integration+Guide+with+default+Narratives#Boxalino-Narrative-API---key-concept%3A-LAYOUT)
 3. the layout blocks are created in Boxalino Intelligence Admin with the required JSON schema for the use-case
-4. the narrative layout is built and linked to a TPO (main request)
-5. **define static content in the narrative layout (for campaigns, banners, titles, names, etc).** the migration to a dynamic-context is done once the layout narrative is final and the integration works with static content.
+4. the narrative layout is built and linked to a WPO (main request)
+5. **define static content in the narrative layout (for campaigns, banners, titles, names, etc).** the migration to a dynamic-context is done by Boxalino once the layout narrative is final and the integration works with static content.
 
 ## Steps
 _Steps 1-2 are generic (but custom) for an API integration. Steps 3-6 are Magento default._
