@@ -39,6 +39,8 @@ For the blog list sample, there are 2 different lists displayed in 2 different w
 - [an item view](https://github.com/boxalino/rtux-integration-magento2/blob/2.0.0/view/frontend/templates/api/element/content/item.phtml) which will show how to access properties from the bx-hit API element
 - [a block-item view](https://github.com/boxalino/rtux-integration-magento2/blob/2.0.0/view/frontend/templates/api/element/content/block.phtml) in which the properties are accessed directly from the Layout Block (block) API response, based on the declared JSON schema.
 
+**The templates must be updated when switching to a real-case integration, in order to reflect the data part of your API response (returnFields property of the API Request)**
+
 ### 3. Implement the Boxalino RTUX API ContextInterface
 **This is a generic step for any feature integration**
 
