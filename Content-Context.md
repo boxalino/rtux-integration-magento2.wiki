@@ -10,6 +10,12 @@ In the Boxalino ecosystem, **_content_** refers to any other data type (voucher,
 >
 > _If there is no narrative assigned to the choice/widget requested, the response will be empty._
 
+## Requirements
+
+The declared Layout Blocks uses rtux-magento2 elements available in tag **2.0.0** and newer.
+Review the [composer.json](https://github.com/boxalino/rtux-integration-magento2/blob/2.0.0/composer.json) for more details on dependencies.
+
+
 ## Integration description
 _In the **Layout Blocks JSON** & **Narrative Layout JSON** sample provided , a "read" widget (a list of blogs) will be added to the page (user account)._
 
