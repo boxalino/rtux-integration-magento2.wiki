@@ -13,7 +13,8 @@ In the Boxalino ecosystem, **_content_** refers to any other data type (voucher,
 ## Requirements
 
 The declared Layout Blocks uses rtux-magento2 elements available in tag **2.0.0** and newer.
-Review the [composer.json](https://github.com/boxalino/rtux-integration-magento2/blob/2.0.0/composer.json) for more details on dependencies.
+
+**Review the [composer.json](https://github.com/boxalino/rtux-integration-magento2/blob/2.0.0/composer.json) for more details on dependencies.**
 
 
 ## Integration description
