@@ -34,7 +34,7 @@ The filters list can be changed by rewriting the _addFilters(RequestInterface $r
 
 _FYI: the request definition must be defined on the context. For the CMS context scenario - where there is no search query/subphrases or other context-specific properties required - the ListingRequestDefinitionInterface is sufficient. Based on your requirements, a different request definition can be used._
 
-### 3. [Create the CMS block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Cms.php) 
+### 3. [Create the API block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Api.php) 
 The CMS block can be generic and can be re-usable. 
 The API request is done on `protected function _prepareLayout()`.
 
