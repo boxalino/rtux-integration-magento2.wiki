@@ -2,6 +2,8 @@ Boxalino Winning Interactions platform is provided through Boxalino Narrative AP
 
 This repository provides you samples of how to access to this API through the [framework layer](https://github.com/boxalino/rtux-magento2). You will therefore not need to access the API directly.
 
+> The API can be directly called by following [the official **Narrative API Technical References**](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8749643/Narrative+API+-+Technical+Reference)
+
 The Boxalino Real Time User Experience (RTUX) Integration repository consists of integration guidelines aiming to assist the integration teams assigned with the Boxalino project. It will provide code samples to the most commonly used default requests which covers the vast majority of cases for the typical Boxalino integration.
 
 For your information, here is the official [Narrative API Technical References](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8749643/Narrative+API+-+Technical+Reference).
@@ -14,7 +16,6 @@ Before continuing, make sure that:
 2. the Boxalino account has an active data index (be it development or production)
 3. the working setup is using the appropriate configurations (dev/test flags, API key, account name, etc)
 
-The API can be directly called by following [the official **Narrative API Technical References**](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8749643/Narrative+API+-+Technical+Reference)
 
 ## Before you start
 Before trying to make any API call, make sure you have followed these steps:
