@@ -6,7 +6,7 @@ The Boxalino Real Time User Experience (RTUX) Integration repository consists of
 
 For your information, here is the official [Narrative API Technical References](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8749643/Narrative+API+-+Technical+Reference).
 
-**If you are new to using Boxalino in a Magento 2 environment, please have first a look at our introduction documentation [here](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/392396801/Magento+2)
+**If you are new to using Boxalino in a Magento 2 environment, please have first a look at our introduction documentation [here](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/392396801/Magento+2)**
 
 
 Before continuing, make sure that:
