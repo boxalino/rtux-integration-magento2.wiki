@@ -40,9 +40,12 @@ The exporter can be executed with the use of the Magento cron jobs.
 </group>
 ```
 
+https://github.com/boxalino/exporter-magento2/wiki/Full-data-sync
+
 > Add the cron job only for the indexer that uses the "Update on Save" mode (check the Index Management view in Magento2 back-end)
  
 4. If mview is enabled for the project (generally used as part of a 30min-cron), configure the schedule time to ensure that delta exports do not happen more often than every 30min.
+https://github.com/boxalino/exporter-magento2/wiki/Delta-data-sync
 
 > The mview checks the "execute" function of the indexer.
 
