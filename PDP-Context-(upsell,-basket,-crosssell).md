@@ -27,7 +27,7 @@ In the most basic integration (ex: [when extending from the provided base Contex
 - the products visibility (as filter values)
 - the products category (as filter - depends on the context)
 - the return fields (which can be set via layout XML as well)
-- the group by - must be set to **id** 
+- the group by - must be set to **products_group_id** 
 
 The filters list can be changed by rewriting the _addFilters(RequestInterface $request)_ function.
 
