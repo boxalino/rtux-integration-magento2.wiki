@@ -40,7 +40,7 @@ In order to enable Boxalino JS autocomplete requests, the following steps must b
 
 1. _Update plugin configurations._ 
 
-In order to make API requests just with the use of the API-key, request from Boxalino support team the **JavaScript API Key**. The configurations path in your Magento2 back-end is: _Stores >> Configuration >> Boxalino API >> REST API >> JS API Key_
+In order to make API requests just with the use of the API-key, request from Boxalino support team the [**JavaScript API Key**- with PUBLIC_NARRATIVE role](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/713785345/API+Credentials#Roles). The configurations path in your Magento2 back-end is: _Stores >> Configuration >> Boxalino API >> REST API >> JS API Key_
 
 2. _Initialize the rtuxApiHelper JS component_. 
 
