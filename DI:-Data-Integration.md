@@ -18,20 +18,13 @@ The integration type refers to the content to be synchronized:
 
 For other integration types (blogs, etc) from 3rd party sources, please review the [**Transformer service documentation**](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/662536193/Transformer)
 
-
-***
-
-## Service Update
-
-### Review the data mapping information https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/596803624/Data+Integration+Layer#Data-Mapping
-
 ***
 
 ## INTEGRATION
 Due to the custom nature of the data integration, the used interfaces are to be defined in the **Boxalino Integration layer** repository from the project`s codebase.
 
 For a generic out-of-the-box integration, the following aspects are to be configured:
-https://github.com/boxalino/rtux-integration-shopware/tree/3.1.0/src/Resources/config/services/di
+https://github.com/boxalino/rtux-integration-magento2/blob/3.0.0/etc/di_config/di-full.xml
 
 ### Console Command
 There are 2 ways to ensure that the full & delta running daily:
