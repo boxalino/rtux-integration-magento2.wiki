@@ -1,6 +1,6 @@
 **The Magento2 Data Integration Layer is available as a stand-alone repository & plugin https://github.com/boxalino/data-integration-magento2**
 
-> The use of the Data Integration Layer requires to use the samples & guidelines newer than **tag 3.0.0** of the Integration Layer Guidelines https://github.com/boxalino/rtux-integration-magento2/tree/3.0.0. This will, respectively, update the Framework Layer (rtux-magento2) to version ~2.4.0
+> The use of the Data Integration Layer requires to use the samples & guidelines newer than **tag 3.0.0** (or *master branch*) of the Integration Layer Guidelines https://github.com/boxalino/rtux-integration-magento2/tree/3.0.0. This will, respectively, update the Framework Layer (rtux-magento2) to version ~2.4.0
 
 **The complete documentation is available on the [data-integration-magento2 wiki page](https://github.com/boxalino/data-integration-magento2/wiki/Integration)**
 
