@@ -11,10 +11,11 @@ The content of the API response depends 100% on the layout blocks.
 
 ## Integration description
 
-_The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic (only a product_list and product item element). Following this integration, an items collection **related to loaded product** will be displayed. Magento2 already has the **Related**(Upsell, Crosssell, Promotion, Random) block which is used generically for added sections on PDP. In the provided strategy, the Layout Block uses a property "type" which is configured in the Narrative Layout by using values Magento2 template is familiar with. 
+_The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic (only a product_list and product item element). Following this integration, an items collection **related to loaded product** will be displayed. Magento2 already has the **Related**(Upsell, Crosssell, Promotion, Random) block which is used generically for added sections on PDP. In the provided strategy, the Layout Block uses a property "type" which is configured in the Narrative Layout by using values Magento2 template is familiar with._
 
 1. Strategy #2A will have a fallback to M2 blocks: will extend from Magento2 base blocks and declare new preferences for them. 
-2. Strategy #2B is using **virtual types**. Strategy #2C is for a basket context.._
+2. Strategy #2B is using **virtual types**. Strategy #2C is for a basket context..
+3. Strategy #2C is for the checkout CROSS-SELL block (adds all cart items as context items)
 
 **More documentation on the provided elements is available in the [framework wiki](https://github.com/boxalino/rtux-magento2/wiki).**
 
