@@ -1,7 +1,7 @@
 **Before you continue, make sure the [required integration steps](https://github.com/boxalino/rtux-integration-magento2/wiki#before-you-start) have been completed.**
 
-The PDP context is used in order to access recommendations customized for the product items defined as the "item contexts"(ex: crosssell, upsell, basket, etc)
-The content of the response depends 100% on your design and layout blocks desired.
+The PDP (product view) context is used in order to access recommendations customized for the _product_ items defined as the "item contexts"(ex: crosssell, upsell, basket, etc).
+The content of the API response depends 100% on the layout blocks.
 
 > _The content of the response depends 100% on your design and layout blocks desired._
 >
@@ -11,7 +11,10 @@ The content of the response depends 100% on your design and layout blocks desire
 
 ## Integration description
 
-_The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic. Following this integration, a related products collection will be displayed on any product page based on the IDs provided by Boxalino. Magento2 already has the **Related** block which is used generically for the related products. The template requires a property "type" which must be configured in the Narrative Layout by using values from your template. Strategy #2A will have a fallback to M2 blocks: will extend from Magento2 base blocks and declare new preferences for them. Strategy #2B is using **virtual types**. Strategy #2C is for a basket context.._
+_The **Layout Blocks JSON** & **Narrative Layout JSON** sample is minimalistic (only a product_list and product item element). Following this integration, an items collection **related to loaded product** will be displayed. Magento2 already has the **Related**(Upsell, Crosssell, Promotion, Random) block which is used generically for added sections on PDP. In the provided strategy, the Layout Block uses a property "type" which is configured in the Narrative Layout by using values Magento2 template is familiar with. 
+
+1. Strategy #2A will have a fallback to M2 blocks: will extend from Magento2 base blocks and declare new preferences for them. 
+2. Strategy #2B is using **virtual types**. Strategy #2C is for a basket context.._
 
 **More documentation on the provided elements is available in the [framework wiki](https://github.com/boxalino/rtux-magento2/wiki).**
 
@@ -27,7 +30,6 @@ In the most basic integration (ex: [when extending from the provided base Contex
 - the products visibility (as filter values)
 - the products category (as filter - depends on the context)
 - the return fields (which can be set via layout XML as well)
-- the group by - must be set to **products_group_id** 
 
 The filters list can be changed by rewriting the _addFilters(RequestInterface $request)_ function.
 
@@ -36,8 +38,8 @@ _FYI: the **ItemRequestDefinitionInterface** must be defined on the context due 
 **Please follow either strategy A,B or C presented bellow.**
 
 ## Strategy A
-> For this strategy the base Magento2 recommendations blocks are extended, updated and declared as preferences.
-> (ex: Related, Crosssell, Upsell, etc)
+> For this strategy the **base Magento2 recommendations blocks are extended**, updated and declared as preferences.
+> (ex: Related, Crosssell, Upsell, Promotion, Random etc)
 
 ### **2.A Strategy A**: [Create the Related block](https://github.com/boxalino/rtux-integration-magento2/blob/master/Block/Api/Product/Related.php) 
 To keep things simple, the default Magento2 Related block is used as a parent in order to also ensure a safe fallback strategy.
