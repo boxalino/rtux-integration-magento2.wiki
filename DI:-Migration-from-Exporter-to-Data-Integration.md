@@ -7,6 +7,8 @@ The difference in export between exporter-magento2 & data-integration-magento2 i
 
 **This means the prefix `products_` must be removed from your integration templates & return fields.**
 
+> The migration can happen first on an environment with dev=true, test=false. This will update the dev data index and allow to make IA optimization changes for test=true (test configurations). The code changes can be pushed to prod once it is confirmed the data index is in the final stages of being replaced.
+
 ## Migration steps
  
 ### 1. Add the repository to your project, configure & do a first full sync
