@@ -27,7 +27,12 @@ Review your code for any `getReturnFields()` function definitions (if you follow
 
 > The returnFields for autocomplete/quick-search are configured in IA - **search widget**. You can edit them directly in IA or contact Boxalino for assistance :) (it`s a one-time update)
 
-### 5*. Remove the property provider prefix
+### 5. Update the template files (remove `products_` from requested field names)
+One of such template is the [autocomplete template](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/templates/api/autocomplete/template.phtml)
+
+> Review your whole integration layer repository for any products_ prefixes in templates. Those must be removed.
+
+### 6*. Remove the property provider prefix
 Review your Model\Api\Context files and remove the line `$this->filterablePropertyProvider->setPropertyPrefix("products_");` [(example)](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/Context/SearchContext.php#L50)
 
 ## Regular Data Synchronization
