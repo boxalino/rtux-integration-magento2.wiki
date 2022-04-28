@@ -20,7 +20,7 @@ https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/392396801/Magento+2#Setup-
 Use the latest versions for boxalino/rtux-magento2 & boxalino/rtux-api-php
 
 ### 3. Update the API request default filters (remove "products_" `filters` property)
-1. Adjust the requested filter fields `getVisibilityFilter()` and `getActiveFilter` as seen in the [IntegrationContextTrait](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/IntegrationContextTrait.php)
+1. Adjust (add if missing or update) the requested filter fields `getVisibilityFilter()` and `getActiveFilter` as seen in the [IntegrationContextTrait](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/IntegrationContextTrait.php)
 
 2. Update the filter fields in the [autocomplete mixin (JS)](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/web/js/rtuxApiAutocompleteMixin.js#L168)
 
