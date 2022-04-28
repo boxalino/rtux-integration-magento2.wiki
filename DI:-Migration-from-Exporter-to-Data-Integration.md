@@ -16,6 +16,10 @@ This step will create the data index based on the new data structure.
 Instructions:
 https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/392396801/Magento+2#Setup-for-the-Data-Integration-Layer-%5BinlineCard%5D
 
+#### 1.2 Disable (from configurations) the boxalino/exporter-magento2 plugin
+Disable from configurations first https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_product.xml#L62
+Remove from project at the end of migration
+
 ### 2. Update the other dependencies
 Use the latest versions for boxalino/rtux-magento2 & boxalino/rtux-api-php
 
@@ -36,6 +40,9 @@ One of such template is the [autocomplete template](https://github.com/boxalino/
 
 ### 6*. Remove the property provider prefix
 Review your Model\Api\Context files and remove the line `$this->filterablePropertyProvider->setPropertyPrefix("products_");` [(example)](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/Context/SearchContext.php#L50)
+
+### 7. Remove boxalino/exporter-magento2 plugin
+Remove both the plugin and any integration code in your di.xml / crontab.xml / indexer.xml / mview.xml
 
 ## Regular Data Synchronization
 
