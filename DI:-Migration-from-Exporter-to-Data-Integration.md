@@ -51,3 +51,5 @@ https://github.com/boxalino/data-integration-magento2/wiki/Integration:-Delta
 ### 3. Integrate the daily *product* full syncs (CLI cronjob)
 https://github.com/boxalino/data-integration-magento2/wiki/Integration:-Full#3-declare-a-cli-command
 
+> If your integration decision at step #2 is MVIEW - make sure to integrate the DI full for MVIEW as well 
+
