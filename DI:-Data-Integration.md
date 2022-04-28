@@ -8,7 +8,7 @@
 The integration mode refers to the integration strategy:
 1. **Full**    : the full content for the given type and the adjacent documents required for it.
 2. **Delta**   : partial content for the given type, based on the _sync check_ (when was the last sync)
-3. **Instant** : targeted content update (special fields with high impact on real-time response), based on the changed _ids_. **_!!!Requires integration review & test by the client!!!_**
+3. **Instant** (not released) : targeted content update (special fields with high impact on real-time response), based on the changed _ids_. **_!!!Requires integration review & test by the client!!!_**
 
 ## Integration Type
 The integration type refers to the content to be synchronized:
