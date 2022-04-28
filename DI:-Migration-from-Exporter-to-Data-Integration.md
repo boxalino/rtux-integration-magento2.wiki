@@ -44,9 +44,9 @@ This is required only once per migration. Future syncs for users & order happen 
 
 ### 2. Integrate the delta data syncs
 https://github.com/boxalino/data-integration-magento2/wiki/Integration:-Delta
-8.1 Product (every hour)
-8.2 Order (once per day)
-8.3 User (once per day)
+*  8.1 Product (every hour)
+*  8.2 Order (once per day)
+*  8.3 User (once per day)
 
 ### 3. Integrate the daily *product* full syncs (CLI cronjob)
 https://github.com/boxalino/data-integration-magento2/wiki/Integration:-Full#3-declare-a-cli-command
