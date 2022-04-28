@@ -42,7 +42,7 @@ One of such template is the [autocomplete template](https://github.com/boxalino/
 Review your Model\Api\Context files and remove the line `$this->filterablePropertyProvider->setPropertyPrefix("products_");` [(example)](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/Context/SearchContext.php#L50)
 
 ### 7. Remove boxalino/exporter-magento2 plugin
-Remove both the plugin and any integration code in your di.xml / crontab.xml / indexer.xml / mview.xml
+Remove both the plugin and any integration code in your di.xml / crontab.xml / indexer.xml / mview.xml (namespace: `Boxalino\Exporter`)
 
 ## Regular Data Synchronization
 
