@@ -12,7 +12,8 @@ Prepare the [autocomplete JS template](https://github.com/boxalino/rtux-integrat
 > The API response bx-attributes must be included in the HTML tags.
 
 ### Widgets
-1. Create a new widget - _autocomplete_rec_. Context: search.
+1*. Create a new widget - _autocomplete_rec_. Context: search.
+> This is done in case a conditional layout is used. The integration will make an API request without any query in order to display: trending terms, personalized search terms & recommended products.
 2. Add [required returnFields use-case](https://github.com/boxalino/rtux-integration-magento2/wiki/Autocomplete-(JS)#optimization-strategy-add-return-fields) 
 3. [Save & test / Publish](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin#deploy)
 
