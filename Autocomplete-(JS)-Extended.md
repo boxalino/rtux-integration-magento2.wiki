@@ -18,7 +18,7 @@ Prepare the [autocomplete JS template](https://github.com/boxalino/rtux-integrat
 2. Add [required returnFields use-case](https://github.com/boxalino/rtux-integration-magento2/wiki/Autocomplete-(JS)#optimization-strategy-add-return-fields) 
 3. [Save & test / Publish](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin#deploy)
 
-### Template Resources
+### Template Resources (for conditional layout)
 `[{"id":557,"uniqueKey":"query-is-not-empty","status":"active","accessor":"search-query-","parameterValue":{"value":"query","operator":"=","condtionalValue":"","parameters":null},"conditional":null,"simple":null,"ifResources":[],"elseResources":[],"afterResources":[],"elseText":null,"parameterValues":[],"parameters":[],"route":"template-resources","reqParams":null,"$fromServer":true,"parentResource":null,"restangularCollection":false,"isSelected":true}]`
 
 ### Narrative Layout (conditional)
