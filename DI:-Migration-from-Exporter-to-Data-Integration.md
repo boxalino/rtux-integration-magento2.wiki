@@ -17,14 +17,14 @@ Instructions:
 https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/392396801/Magento+2#Setup-for-the-Data-Integration-Layer-%5BinlineCard%5D
 
 #### 1.2 Disable (from configurations) the boxalino/exporter-magento2 plugin
-Disable from configurations first https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_product.xml#L62
-Remove from project at the end of migration
+* Disable from configurations first https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_product.xml#L62
+* Remove from project at the end of migration
 
 ### 2. Update the other dependencies
 Use the latest versions for boxalino/rtux-magento2 & boxalino/rtux-api-php
 
 ### 3. Update the API request default filters (remove "products_" `filters` property)
-1. Adjust (add if missing or update) the requested filter fields `getVisibilityFilter()` and `getActiveFilter` as seen in the [IntegrationContextTrait](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/IntegrationContextTrait.php)
+1. Adjust (**add** if missing or **update**) the requested filter fields `getVisibilityFilter()` and `getActiveFilter()` as seen in the [IntegrationContextTrait](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/Api/Request/IntegrationContextTrait.php)
 
 2. Update the filter fields in the [autocomplete mixin (JS)](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/web/js/rtuxApiAutocompleteMixin.js#L168)
 
