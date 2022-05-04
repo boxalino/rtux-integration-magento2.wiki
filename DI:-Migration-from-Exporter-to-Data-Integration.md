@@ -17,8 +17,8 @@ Instructions:
 https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/392396801/Magento+2#Setup-for-the-Data-Integration-Layer-%5BinlineCard%5D
 
 #### 1.2 Disable (from configurations) the boxalino/exporter-magento2 plugin
-* Disable from configurations first https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_product.xml#L62
-* Remove from project at the end of migration
+* Disable from configurationS https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_product.xml#L62
+* Disable from Magento2 installed plugins
 
 ### 2. Update the other dependencies
 Use the latest versions for boxalino/rtux-magento2 & boxalino/rtux-api-php
