@@ -31,11 +31,14 @@ The provided [ApiFacet model](https://github.com/boxalino/rtux-magento2/blob/mas
 
 > The model requires the configuration for the selected values delimiter which is done via [di.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L48); This is the character by which the multi-select filter items will be divided.
 
-4. _Update the DI_
+4. _Update the di.xml_
 
 As mentioned in the Layered Navigation documentation, the navigation is a declared virtualType. 
 For the context of search/navigation (where the layered navigation is typically used), [new preferences have to be declared](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/di.xml) for the Magento\LayeredNavigation\Block\Navigation types.
 
+5. _Load facets (discountedPrice & categories)_
+Review the available JSON from https://github.com/boxalino/rtux-integration-magento2/wiki/JSON-Guidelines-(Complete)#merchandising--facets .
+Edit the facets once loaded (optionally).
 
 ***
 # Layout Block JSON
