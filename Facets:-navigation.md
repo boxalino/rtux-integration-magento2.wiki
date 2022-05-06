@@ -36,8 +36,10 @@ The provided [ApiFacet model](https://github.com/boxalino/rtux-magento2/blob/mas
 As mentioned in the Layered Navigation documentation, the navigation is a declared virtualType. 
 For the context of search/navigation (where the layered navigation is typically used), [new preferences have to be declared](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/di.xml) for the Magento\LayeredNavigation\Block\Navigation types.
 
-5. _Load facets (discountedPrice & categories)_
+5. _Load facets (**discountedPrice & categories**)_
+
 Review the available JSON from https://github.com/boxalino/rtux-integration-magento2/wiki/JSON-Guidelines-(Complete)#merchandising--facets .
+
 Edit the facets once loaded (optionally).
 
 ***
