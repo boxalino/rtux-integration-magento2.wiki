@@ -46,9 +46,9 @@ Check the wiki pages from the **Data Integration Layer** repository on:
 #### Full
 One full data integration per day
 #### Delta 
-One delta per hour or as often as every 5-10-30min (project-based)
+One delta per hour or as often as every 20-30min (project-based)
 #### Instant (optional)
-In case your project is sensitive to data updates (stock, price, categories), activate the instant data updates.
+In case your project is sensitive to data updates (stock, price, categories), activate the instant data updates as often as every 5min.
 
 ### Order Data Integration
 #### Full
