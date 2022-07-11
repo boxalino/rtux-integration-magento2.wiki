@@ -37,7 +37,7 @@ There are 2 ways to ensure that the full & delta running daily:
 Check the wiki pages from the **Data Integration Layer** repository on:
 1. [Full Data Integration](https://github.com/boxalino/data-integration-magento2/wiki/Integration:-Full)
 2. [Delta Data Integration](https://github.com/boxalino/data-integration-magento2/wiki/Integration:-Delta)
-3. [Instant Updates](https://github.com/boxalino/data-integration-magento2/wiki/Integration:-Instant-Update)
+3. [Instant Updates](https://github.com/boxalino/data-integration-magento2/wiki/Integration:-Instant)
 
 **For generic integration options reviews and purpose, use the [Integration Strategies confluence page](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Strategies)**
 
