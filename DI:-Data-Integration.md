@@ -65,6 +65,8 @@ This is done in 3 steps:
 1. Create your data provider model & resource
 2. Update the `docProductSchemaDataProviderResolver` definition in di.xml  for the property to be updated (ex: to replace visibility, `<item name="visibility" xsi:type="object">Boxalino\DataIntegration\Model\DataProvider\Document\Product\Visibility</item>` becomes `<item name="visibility" xsi:type="object">BoxalinoClientProject\BoxalinoDataIntegration\Model\DataProvider\Document\Product\Visibility</item>`) 
 
+The custom model&resource from your integration layer can use the default/baseline available in boxalino/data-integration-magento2. 
+This will ensure that the other functionalities (ex: setting configuration, switching export modes full-delta-instant, data format) is maintained.
 
 ## Requirements
 ### Product Data Integration
