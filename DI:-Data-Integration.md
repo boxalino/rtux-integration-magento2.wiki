@@ -41,6 +41,31 @@ Check the wiki pages from the **Data Integration Layer** repository on:
 
 **For generic integration options reviews and purpose, use the [Integration Strategies confluence page](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Strategies)**
 
+
+## CUSTOM INTEGRATION
+
+The DI layer includes the following elements:
+1. [Console](https://github.com/boxalino/data-integration-magento2/tree/master/Framework/Console) : the CLI commands for triggering different mode&types of data sync . You can use the base to create custom CLI commands as well.
+
+2. [Integration Handlers](https://github.com/boxalino/data-integration-magento2/tree/master/Service/Integration) : they are declared per content (product, order, user) & mode (full, delta, instant). They have a single role: to run the `integrate` logic. 
+
+For ex: the [`ProductIntegrationHandlerInterface`](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/product-full.xml) manages the integration of product full exports. It receives configuration for `docHandlers` (handlers to export different kind of doc_X content: ex: doc_attribute (`DocAttributeHandlerInterface`), doc_attribute_value (`DocAttributeValueHandlerInterface1), doc_language (`DocLanguageHandlerInterface`), doc_product (`DocProductHandlerInterface`) ). Once these files have been integrated, it makes the `SYNC REQUEST`. The `SYNC REQUEST` triggers the computation on Boxalino DI endpoints.
+
+Each of the _document handlers_ mentioned above is responsible to export [the JSONL for the respective data structure](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/252280881/Data+Structure). Due to this, they are entirely customable. 
+
+### Document handlers - property handlers
+Every attribute in the [data structure (ex: doc_product)](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/252149870/doc+product) is managed by a `property handler` element. The `propertyHandlers` are declared in the integration layer, as part of the [`DocProductHandlerInterface` definition](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_product.xml#L13). 
+
+Each property handler is using a *data provider* (in terms of Magento2: a model and a resource). The `data provider` is responsible for accessing the DB and giving access to the content. 
+
+The mapping between the property handler and the data provider is done with the help of a resolver, based on the _item name_ in the di.xml.
+
+### Changing a data provider for an existing attribute
+This is done in 3 steps:
+1. Create your data provider model & resource
+2. Update the `docProductSchemaDataProviderResolver` definition in di.xml  for the property to be updated (ex: to replace visibility, `<item name="visibility" xsi:type="object">Boxalino\DataIntegration\Model\DataProvider\Document\Product\Visibility</item>` becomes `<item name="visibility" xsi:type="object">BoxalinoClientProject\BoxalinoDataIntegration\Model\DataProvider\Document\Product\Visibility</item>`) 
+
+
 ## Requirements
 ### Product Data Integration
 #### Full
