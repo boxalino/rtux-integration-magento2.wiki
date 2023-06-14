@@ -19,7 +19,7 @@ In the framework repository is provided the structure which is used:
 
 ## Integration
 
-1. Declare the [DI preference](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L12) 
+1. Declare the [DI preference](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L16) 
 2. Identify the desired frontend sorting options
 3. Identify the Boxalino fields required for as data-source
-4. [Add the sorting options as arguments](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L13) to the model.
+4. [Add the sorting options as arguments](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L17) to the model.
