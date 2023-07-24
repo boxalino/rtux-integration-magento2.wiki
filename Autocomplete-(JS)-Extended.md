@@ -3,19 +3,22 @@ This Autocomplete integration will offer:
 2.  return of property matches (ex: brands, categories, etc)
 
 ### Code
-Update the API request in the [rtuxAutocompleteMixin.js](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/web/js/rtuxApiAutocompleteMixin.js#L174) to include the property requests.
+1. Update the API request in the [rtuxAutocompleteMixin.js](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/web/js/rtuxApiAutocompleteMixin.js#L174) to include the property requests.
+**This step is only required if there is a requirement to show input recommendations for certain properties (ex: categories, blog articles, etc).**
 
 > Review the render flow all-together
 
 Prepare the [autocomplete JS template](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/templates/api/autocomplete/template.phtml). 
+**This step is required when new Layout Blocks, with different template-ids have been included in your narrative layout.**
 
 > The API response bx-attributes must be included in the HTML tags.
 
 ### Widgets*
-> This is done in case a conditional layout is used. The integration will make an API request without any query in order to display: trending terms, personalized search terms & recommended products.
+> The integration will make an API request without any query in order to display: trending terms, personalized search terms & recommended products.
 
 1. Create a new widget - _autocomplete_rec_. Context: search.
 2. Add [required returnFields use-case](https://github.com/boxalino/rtux-integration-magento2/wiki/Autocomplete-(JS)#optimization-strategy-add-return-fields) 
+* **We strongly suggest to make use of the [selected fields](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/856129551/Selected+fields+Render+products+without+database+look-up) in your integration**
 3. [Save & test / Publish](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin#deploy)
 
 ### Template Resources (for conditional layout)
