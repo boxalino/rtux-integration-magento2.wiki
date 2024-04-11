@@ -1,3 +1,10 @@
+# DEPRECATED
+## Notice
+The Data Exporter Layer is replaced by the Data Integration Layer.
+For integrations to come, please use the DI plugin: https://github.com/boxalino/data-integration-magento2
+
+> Check the documentation for migrating to the Data Integration Layer https://github.com/boxalino/rtux-integration-magento2/wiki/DI:-Migration-from-Exporter-to-Data-Integration
+
 **Before you continue, make sure the [required integration steps](https://github.com/boxalino/rtux-integration-magento2/wiki#before-you-start) have been completed.**
 
 The Magento2 data exporter is isolated in [a dedicated repository](https://github.com/boxalino/exporter-magento2) which can be used as a dependency for the integration layer.
