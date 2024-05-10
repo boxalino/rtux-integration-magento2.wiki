@@ -69,6 +69,8 @@ In order to integrate the API redirect values, the controller must be rewritten:
 2. Declare the preference in [di.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L58)
 > The redirect values are configured in Intelligence Admin by the client/customer. https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/354943221/Search+Redirects
 
+3. Declare the preference in [frontend/di.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/di.xml#L3) for LayeredNavigation
+
 ### 4. Follow the [navigation facets](https://github.com/boxalino/rtux-integration-magento2/wiki/Facets:-navigation) integration
 
 ### 5. (Optional) Follow the [top facets](https://github.com/boxalino/rtux-integration-magento2/wiki/Facets:-top) integration
