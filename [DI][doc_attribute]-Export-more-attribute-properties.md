@@ -62,7 +62,7 @@ class ExtendedEavAttribute extends EavAttribute
 ```
 
 ### Data Provider
-
+```
 <?php declare(strict_types=1);
 namespace <your-integration-layer>\Model\DataProvider\Document\Attribute;
 
@@ -117,4 +117,4 @@ class ExtendedEavAttribute extends EavAttribute
 
 
 }
-
+```
