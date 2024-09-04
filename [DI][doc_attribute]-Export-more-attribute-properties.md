@@ -86,7 +86,7 @@ class ExtendedEavAttribute extends EavAttribute
         $this->extendedResourceModel = $extendedResourceModel;
         $this->resourceModel = $resource;
         $this->attributeList = new \ArrayObject();
-        $this->extenedAttributeProperties = [];
+        $this->extendedAttributeProperties = [];
 
         parent::__construct($resource);
     }
