@@ -12,6 +12,7 @@ The easiest way to extend what is being exported for each attribute, is to creat
 4. In your integration layer di.xml, replace:
  * the use of `Boxalino\DataIntegration\Service\Document\Attribute\EavAttribute` with service #1
  * the use of `Boxalino\DataIntegration\Model\DataProvider\Document\Attribute\EavAttribute` with service #2
+5. Notify Boxalino which properties are exported and how they should be considered for further integrations
 
 ## Code Samples
 ### Property Handler
