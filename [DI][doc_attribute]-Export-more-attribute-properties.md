@@ -15,7 +15,7 @@ The easiest way to extend what is being exported for each attribute, is to creat
 
 ## Code Samples
 ### Property Handler
-
+`
 <?php declare(strict_types=1);
 namespace <your-integration-layer>\Service\Document\Attribute;
 
@@ -59,6 +59,7 @@ class ExtendedEavAttribute extends EavAttribute
 
 
 }
+`
 
 ### Data Provider
 
