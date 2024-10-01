@@ -17,6 +17,24 @@ Every new property exported must be part of `doc_attribute` export as well. This
 
 > Check the doc_attribute data structure [here](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/252280945/doc_attribute)
 
+### SAMPLE
+There already are available samples for additionally-computed properties in your plugin. Check the updates required to activate the export for review_summary information (as of tag: 2.0.12, 3.1.1, 4.1.1)
+
+1. add this to the **propertyHandlers** of `Boxalino\DataIntegrationDoc\Service\Integration\Doc\DocProductHandlerInterface`
+```
+<item name="review_summary" xsi:type="object">Boxalino\DataIntegration\Service\Document\Product\Attribute\ReviewSummary</item>
+```
+
+2. add this to the **dataProviders** of `docProductSchemaDataProviderResolver`
+```
+<item name="review_summary" xsi:type="object">Boxalino\DataIntegration\Model\DataProvider\Document\Product\ReviewSummary</item>
+```
+
+3. add this to **propertyHandlers** of `Boxalino\DataIntegrationDoc\Service\Integration\Doc\DocAttributeHandlerInterface`
+```
+<item name="extendedAttribute" xsi:type="object">Boxalino\DataIntegration\Service\Document\Attribute\ExtendedAttribute</item>
+```
+
 ## Details
 Before continuing, identify what is the property from doc_product schema that will be used to represent your new product information.
 a) Are you replacing an existing _property handler_ & _data provider_?
@@ -39,77 +57,14 @@ The data provided by the _data provider_ via the `public function _getData() : a
 4. In your integration layer di.xml, add:
  * service #1 in the list of `propertyHandlers`
  * service #2 in the list of `dataProviders`
-5. Notify Boxalino which properties are exported and how they should be considered for further integrations
+5. Follow the logs (test:true) and/or check the loaded doc_product & doc_attribute information in BigQuery
 
 ## Code Samples
 ### Property Handler
-```
-<?php declare(strict_types=1);
-namespace <your-integration-layer>\Service\Document\Product\Attribute;
-
-use Boxalino\DataIntegration\Service\Document\Product\Attribute\NumericAttributeAbstract;
-
-/**
- * Class NewProductProperty
- *
- * Exports data for a new numeric product property
- *
- * @package Boxalino\DataIntegration\Service\Document\Product\Attribute
- */
-class NewProductProperty extends NumericAttributeAbstract
-{
-
-    /**
-     * @return string
-     */
-    public function getResolverType(): string
-    {
-        return "new_product_property";
-    }
-
-
-}
-```
+See the example of "sku_is_numeric" [**propertyHandler**](https://github.com/boxalino/rtux-integration-magento2/blob/master/Service/DataIntegration/Document/Product/Attribute/SkuIsNumeric.php)
 
 ### Data Provider
-```
-<?php declare(strict_types=1);
-namespace <your-integration-layer>\Model\DataProvider\Document\Product;
+See the example of "sku_is_numeric" [**dataProvider**](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/DataIntegration/Document/Product/SkuIsNumeric.php) and [it`s resource](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/ResourceModel/DataIntegration/Document/Product/SkuIsNumeric.php)
 
-use Boxalino\DataIntegration\Model\DataProvider\Document\Product\ModeIntegrator;
-use Boxalino\DataIntegration\Model\ResourceModel\Document\DiSchemaDataProviderResourceInterface;
-use <your-integration-layer>\Model\ResourceModel\Document\Product\NewProductProperty as DataProviderResourceModel;
-
-/**
- * Class CustomProperty
- */
-class NewProductProperty extends ModeIntegrator
-{
-
-    /**
-     * @param DataProviderResourceModel | DiSchemaDataProviderResourceInterface $resource
-     */
-    public function __construct(
-        DataProviderResourceModel $resource
-    ){
-        $this->resourceModel = $resource;
-    }
-
-    /**
-     * The resource model must provide data as `di_id`->`product-id`, `new_product_property`->`value`
-     * @return array
-     */
-    public function _getData() : array
-    {
-        return $this->getResourceModel()->getFetchAllByFieldsWebsiteId(
-            [
-                $this->getDiIdField() => "e.entity_id",
-                $this->getAttributeCode() => "e.value"
-            ],
-            $this->getSystemConfiguration()->getWebsiteId()
-        );
-    }
-
-
-}
-```
+### Property definition (for doc_attribute)
+See the example of "sku_is_numeric" [**new property handler**](https://github.com/boxalino/rtux-integration-magento2/blob/master/Service/DataIntegration/Document/Attribute/CustomAttribute.php) and [it`s model](https://github.com/boxalino/rtux-integration-magento2/blob/master/Model/DataIntegration/Document/Attribute/SkuIsNumeric.php)
