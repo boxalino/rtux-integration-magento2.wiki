@@ -26,6 +26,8 @@ Consider the following aspects:
 
 ### di.xml update
 
+[Complete di-saas core integration in your di.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/di-saas_core.xml)
+
 ```
     <preference for="Boxalino\DataIntegrationDoc\Service\Integration\CoreIntegrationHandlerInterface" type="Boxalino\DataIntegration\Service\Integration\CoreIntegrationHandler"/>
     <type name="Boxalino\DataIntegrationDoc\Service\Integration\CoreIntegrationHandlerInterface">
