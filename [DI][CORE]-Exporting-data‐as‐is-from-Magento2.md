@@ -4,11 +4,14 @@ The integration is a Magento2-Adapter to our the DI-SAAS service documented [her
 **The exported information is made available in your account`s GCP core dataset: `bx-bdp-53322.<account>_core.<destination>`**
 (if the data is exported for `dev: true` data index, the resource is available in the `bx-bdp-53322.<account>_core.<destination>_dev` table)
 
-**In order for the service to be active, the CORE export-type must be enabled from Magento2 admin, available on tab Full)**
+**In order for the service to be active, the CORE export-type must be enabled from Magento2 admin, available on tab Full**
+
+## Dependencies
+Use the following tags: `boxalino/data-integration-magento2:4.2.0` and `boxalino/data-integration-doc-php:6.1.0`.
 
 ## Details
 Before starting the integration, consider what information from Magento2 DB is required to export. 
-Every different resource to be exported to BigQuery will be an indepdent `virtualType` in Magento2`s di.xml.
+Every different resource to be exported to BigQuery will be an indepedent `virtualType` in Magento2`s di.xml.
 
 Consider the following aspects:
 1. Only activate the CORE data integration on each website/globally if your ResourceModel (SQL) returns website-specific information (and not something global)
@@ -22,6 +25,7 @@ Consider the following aspects:
 ## Code Samples
 
 ### di.xml update
+
 ```
     <preference for="Boxalino\DataIntegrationDoc\Service\Integration\CoreIntegrationHandlerInterface" type="Boxalino\DataIntegration\Service\Integration\CoreIntegrationHandler"/>
     <type name="Boxalino\DataIntegrationDoc\Service\Integration\CoreIntegrationHandlerInterface">
