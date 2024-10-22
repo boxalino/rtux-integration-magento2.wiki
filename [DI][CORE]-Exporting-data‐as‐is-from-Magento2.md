@@ -21,7 +21,9 @@ Consider the following aspects:
 1. Create a _model_ (known as `dataProvider`, #1) 
 2. Create a _resource model_(**#2**) to be used in your data provider (#1) (it will be used to access data from M2 DB)
 3. Update the di.xml with the CLI command & virtual types
-4. Notify Boxalino which resources/tables are exported and how they should be considered for further integrations
+4. Enable the CORE export type (`boxalino_di_F` > `core` > 1) in Magento2 ADMIN (Data Integration section > Full Data Integration tab > Core)
+5. Execute the command `php bin/magento boxalino:di:core` and monitor the logs (enable the logs from Magento2 ADMIN > Data Integration section > Credentials tab > Is Test > Enable)
+6. Notify Boxalino which resources/tables are exported and how they should be considered for further integrations
 
 ## Code Samples
 
