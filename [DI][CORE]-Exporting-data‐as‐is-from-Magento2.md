@@ -8,6 +8,7 @@ The integration is a Magento2-Adapter to our the DI-SAAS service documented [her
 
 ## Dependencies
 Use the following tags: `boxalino/data-integration-magento2:4.2.0` and `boxalino/data-integration-doc-php:6.1.0`.
+Before upgrading to `boxalino/data-integration-magento2:4.x`, **[REVIEW THE CHANGELOG FOR REQUIRED INTEGRATION UPDATES](https://github.com/boxalino/data-integration-magento2/wiki/Changelog#400)**
 
 ## Details
 Before starting the integration, consider what information from Magento2 DB is required to export. 
